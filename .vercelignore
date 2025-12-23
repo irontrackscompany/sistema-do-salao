@@ -1,0 +1,8 @@
+dist
+electron/*.dmg
+*.dmg
+*.blockmap
+builder-debug*.yml
+builder-effective-config*.yaml
+latest-mac*.yml
+

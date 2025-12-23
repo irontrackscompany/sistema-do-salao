@@ -1,0 +1,64 @@
+{
+  "name": "sistema-salao",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "electron:dev": "concurrently -k \"cross-env BROWSER=none npm run dev -- -p 3000\" \"wait-on http://localhost:3000 && electron .\"",
+    "app:build": "npm run build && electron-builder",
+    "deploy": "vercel --prod"
+  },
+  "build": {
+    "appId": "com.sistemadolsalao.app",
+    "productName": "Sistema do Salão",
+    "copyright": "Copyright © 2024",
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "category": "public.app-category.business",
+      "target": "dmg",
+      "icon": "public/logo.png",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "public/logo.png"
+    },
+    "files": [
+      "electron/**/*",
+      "public/**/*",
+      "package.json"
+    ],
+    "extends": null
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0",
+    "firebase": "^12.6.0",
+    "jspdf": "^3.0.4",
+    "lucide-react": "^0.561.0",
+    "next": "16.0.10",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "sonner": "^2.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "babel-plugin-react-compiler": "1.0.0",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.10",
+    "tailwindcss": "^4",
+    "wait-on": "^9.0.3",
+    "vercel": "^39.0.0"
+  }
+}
