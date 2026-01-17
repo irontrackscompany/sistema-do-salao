@@ -24,6 +24,9 @@
 # misc
 .DS_Store
 *.pem
+*.rtf
+.trae/
+.snapshots/
 
 # debug
 npm-debug.log*
@@ -36,7 +39,10 @@ yarn-error.log*
 
 # vercel
 .vercel
+.vercel-cli
+.vercel-cli/**
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.env*.local

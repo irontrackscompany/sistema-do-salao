@@ -1,0 +1,6498 @@
+{
+  "version": 1,
+  "appId": "default-app-id",
+  "exportedAt": "2025-12-28T07:21:38.333Z",
+  "collections": {
+    "clientes": [
+      {
+        "id": "2Yf22rb3CJvvCyLdbUqn",
+        "phone": "41984177011",
+        "name": "malu ogg",
+        "createdAt": "2025-12-19T18:50:09.284Z",
+        "obs": "",
+        "birth": ""
+      },
+      {
+        "id": "2qM1zugkgOvtkfURznF0",
+        "name": "mariana meloni",
+        "obs": "",
+        "createdAt": "2025-12-13T20:14:53.948Z",
+        "phone": "41996144008",
+        "birth": "1982-06-27"
+      },
+      {
+        "id": "42NOoP05SmJGDfjSTWGJ",
+        "name": "dhenifer vitoria",
+        "birth": "",
+        "createdAt": "2025-12-18T17:22:37.613Z",
+        "obs": "",
+        "phone": "41987685229"
+      },
+      {
+        "id": "8iB6qG0s0KkuiMuwmBko",
+        "phone": "41 99568-3761",
+        "obs": "Banho de gel",
+        "birth": "",
+        "name": "Heloisa Alves Bejes",
+        "createdAt": "2025-12-02T20:10:03.733Z"
+      },
+      {
+        "id": "CA5G6psk3cm68AMSymyE",
+        "phone": "41997464570",
+        "birth": "1998-03-18",
+        "obs": "",
+        "name": "bruna ferraz",
+        "createdAt": "2025-12-13T15:01:42.022Z"
+      },
+      {
+        "id": "NWtp9pmOAUt8zwKdgb4o",
+        "obs": "",
+        "birth": "",
+        "createdAt": "2025-12-16T18:01:21.266Z",
+        "phone": "41992221022",
+        "name": "julia misga"
+      },
+      {
+        "id": "QVy7TVayNjk1R1eNySXC",
+        "birth": "",
+        "phone": "41997190664",
+        "name": "ariele santos",
+        "createdAt": "2025-12-19T17:48:45.376Z",
+        "obs": ""
+      },
+      {
+        "id": "QxV0yvbK0mgLJsZUzhGQ",
+        "phone": "41995982171",
+        "obs": "",
+        "createdAt": "2025-12-17T21:30:14.770Z",
+        "name": "amanda dias",
+        "birth": ""
+      },
+      {
+        "id": "S0mHJuCZwYmo07AB0lWH",
+        "obs": "",
+        "createdAt": "2025-12-17T18:11:35.605Z",
+        "phone": "41996088545",
+        "name": "elisa yamaguch",
+        "birth": ""
+      },
+      {
+        "id": "XhB2Itx4oRZAp4awftkC",
+        "phone": "41984835672",
+        "obs": "",
+        "name": "Andreia Kokott",
+        "createdAt": "2025-12-15T18:23:52.723Z",
+        "birth": ""
+      },
+      {
+        "id": "YGvTtIvCfc78eiKOV9JF",
+        "birth": "1986-01-28",
+        "phone": "41998949082",
+        "obs": "",
+        "name": "Maicon Aurelio",
+        "createdAt": "2025-12-02T14:17:59.905Z"
+      },
+      {
+        "id": "asAEkcn5qivoEUXWMWSE",
+        "name": "carolaine souza",
+        "birth": "",
+        "obs": "",
+        "phone": "41996508023",
+        "createdAt": "2025-12-19T15:34:58.732Z"
+      },
+      {
+        "id": "bVTKL48reWizR8Ig6RZT",
+        "phone": "41996841893",
+        "obs": "",
+        "birth": "",
+        "createdAt": "2025-12-20T12:23:23.251Z",
+        "name": "luzia alves"
+      },
+      {
+        "id": "fvhpPMizAR6nmIjuttyb",
+        "createdAt": "2025-12-13T14:58:57.692Z",
+        "birth": "",
+        "obs": "gloss 17g 25 0x 12v 10 min",
+        "name": "nadia miretzke",
+        "phone": "41991494803"
+      },
+      {
+        "id": "h8fWOauk2UTXgsWjodEt",
+        "name": "catia kokot",
+        "createdAt": "2025-12-15T14:20:37.982Z",
+        "phone": "41996402555",
+        "obs": "mechas volumagem 35",
+        "birth": ""
+      },
+      {
+        "id": "m8YqnNbM5LjYocsDYOcJ",
+        "name": "hacmone ribeiro",
+        "obs": "",
+        "createdAt": "2025-12-21T15:37:31.540Z",
+        "birth": "",
+        "phone": "41996949314"
+      },
+      {
+        "id": "mAogGX9E3Scu5420UInN",
+        "createdAt": "2025-12-17T20:02:08.918Z",
+        "obs": "",
+        "birth": "",
+        "name": "valquiria dos santos",
+        "phone": "41996366104"
+      },
+      {
+        "id": "qG2XUY6sETlIog5xkaNJ",
+        "name": "ana carolina coradassi",
+        "createdAt": "2025-12-19T13:46:40.212Z",
+        "birth": "",
+        "phone": "41995016862",
+        "obs": ""
+      },
+      {
+        "id": "rW6h3vfJk149UldMG7Zz",
+        "name": "gabriela misga",
+        "createdAt": "2025-12-16T18:02:18.065Z",
+        "obs": "",
+        "phone": "41991344191",
+        "birth": ""
+      },
+      {
+        "id": "xod0pBZAmoJXxHXr7nrh",
+        "name": "eliane misga",
+        "birth": "",
+        "createdAt": "2025-12-16T18:00:15.081Z",
+        "obs": "",
+        "phone": "41988137829"
+      }
+    ],
+    "agenda": [],
+    "fichas": [
+      {
+        "id": "0dbpi3RikAME8w4FruOg",
+        "professionalName": "Gabi",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "clientName": "Jucilene Coradasse",
+        "items": [
+          {
+            "type": "servico",
+            "value": 140,
+            "name": "Brow lamination",
+            "method": "pix"
+          },
+          {
+            "name": "Tintura",
+            "method": "pix",
+            "value": 20,
+            "type": "servico"
+          }
+        ],
+        "dateTs": "2025-12-11T03:00:00.000Z",
+        "createdAt": "2025-12-11T18:33:24.538Z",
+        "obs": "50,00 sinal",
+        "total": 160,
+        "date": "2025-12-11"
+      },
+      {
+        "id": "1WQQrcWHuUjPkRORGFuG",
+        "total": 180,
+        "obs": "",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "items": [
+          {
+            "type": "servico",
+            "method": "dinheiro",
+            "name": "Coloração",
+            "value": 180
+          }
+        ],
+        "createdAt": "2025-12-03T13:05:08.239Z",
+        "clientName": "Elaine",
+        "professionalName": "Fran",
+        "dateTs": "2025-12-03T03:00:00.000Z",
+        "date": "2025-12-03",
+        "creatorEmail": "frankokott@gmail.com"
+      },
+      {
+        "id": "2Pp2IuB1M8uQkAERXDy5",
+        "professionalName": "Gabi",
+        "items": [
+          {
+            "name": "Manutenção",
+            "type": "servico",
+            "value": 120,
+            "method": "pix"
+          }
+        ],
+        "date": "2025-12-18",
+        "dateTs": "2025-12-18T03:00:00.000Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "clientName": "Cibele",
+        "obs": "",
+        "total": 120,
+        "createdAt": "2025-12-19T01:11:34.854Z",
+        "creatorEmail": "gabrielastephane11@gmail.com"
+      },
+      {
+        "id": "5HVdAxPiINkfIq3GoeMF",
+        "professionalName": "Gabi",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "createdAt": "2025-12-03T14:20:51.699Z",
+        "date": "2025-12-03",
+        "total": 120,
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "value": 120,
+            "method": "pix",
+            "type": "servico",
+            "name": "Manutenção"
+          }
+        ],
+        "dateTs": "2025-12-03T03:00:00.000Z",
+        "clientName": "Nicoli",
+        "obs": "Vale 120"
+      },
+      {
+        "id": "5YN1hTw5wGrpSTlCTn1X",
+        "obs": "",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 65,
+        "clientName": "Cliente Fran",
+        "dateTs": "2025-12-11T03:00:00.000Z",
+        "items": [
+          {
+            "method": "dinheiro",
+            "value": 50,
+            "type": "servico",
+            "name": "Sobrancelha"
+          },
+          {
+            "type": "servico",
+            "value": 15,
+            "method": "dinheiro",
+            "name": "Buço"
+          }
+        ],
+        "createdAt": "2025-12-12T00:45:27.914Z",
+        "professionalName": "Gabi",
+        "date": "2025-12-11"
+      },
+      {
+        "id": "5csZKDC0CIYk1aEsI19c",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "dateTs": "2025-12-18T03:00:00.000Z",
+        "clientName": "Ilana",
+        "professionalName": "Gabi",
+        "obs": "50 sinal",
+        "total": 120,
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "items": [
+          {
+            "type": "servico",
+            "value": 120,
+            "method": "pix",
+            "name": "Manutenção"
+          }
+        ],
+        "createdAt": "2025-12-19T01:12:25.184Z",
+        "date": "2025-12-18"
+      },
+      {
+        "id": "5gHovomNLbMbDx2v2hVA",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "items": [
+          {
+            "method": "credito_1x",
+            "value": 120,
+            "type": "servico",
+            "name": "gloss express"
+          },
+          {
+            "name": "produto gloss",
+            "type": "produto",
+            "method": "credito_1x",
+            "value": 60
+          },
+          {
+            "type": "servico",
+            "value": 110,
+            "method": "credito_1x",
+            "name": "corte"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "clientName": "elisa yamaguch",
+        "createdAt": "2025-12-17T18:13:14.228Z",
+        "total": 290,
+        "date": "2025-12-15"
+      },
+      {
+        "id": "6R8M1fJ5tcHs2OeWkN8A",
+        "date": "2025-12-15",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "createdAt": "2025-12-15T14:26:00.283Z",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "catia kokot",
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "professionalName": "Fran",
+        "items": [
+          {
+            "type": "produto",
+            "method": "pix",
+            "name": "afrodite",
+            "value": 189
+          }
+        ],
+        "total": 189
+      },
+      {
+        "id": "6eqtS7kW2SRTnXJDv0t8",
+        "clientName": "Selma",
+        "professionalName": "Cibele",
+        "date": "2025-12-18",
+        "total": 160,
+        "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1",
+        "obs": "Cliente pagou 110,00 em dinheiro e 50,00 no pix para agendamento, transferi os 50,00 para o salão.",
+        "dateTs": "2025-12-18T03:00:00.000Z",
+        "creatorEmail": "cibemarchi@gmail.com",
+        "items": [
+          {
+            "value": 160,
+            "name": "Aplicação de cílios volume brasileiro",
+            "method": "dinheiro",
+            "type": "servico"
+          }
+        ],
+        "createdAt": "2025-12-19T00:04:27.147Z"
+      },
+      {
+        "id": "742worczksQiZBVPi57L",
+        "professionalName": "lais",
+        "items": [
+          {
+            "name": "pe",
+            "method": "credito_1x",
+            "value": 35,
+            "type": "servico"
+          }
+        ],
+        "obs": "",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "date": "2025-12-20",
+        "total": 35,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "createdAt": "2025-12-20T22:51:31.542Z",
+        "clientName": "Adriana",
+        "creatorEmail": "frankokott@gmail.com"
+      },
+      {
+        "id": "7LcTXk3uYtezN53T73t3",
+        "clientName": "Marina",
+        "items": [
+          {
+            "type": "servico",
+            "value": 90,
+            "method": "pix",
+            "name": "Esmaltação pé"
+          }
+        ],
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "date": "2025-12-19",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "obs": "",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "professionalName": "Gabi",
+        "createdAt": "2025-12-19T14:27:46.686Z",
+        "total": 90
+      },
+      {
+        "id": "7t11513nDcakgsEs3hfH",
+        "professionalName": "Gabi",
+        "createdAt": "2025-12-10T22:52:39.123Z",
+        "clientName": "Viviane",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "total": 130,
+        "items": [
+          {
+            "name": "Manutenção",
+            "type": "servico",
+            "value": 120,
+            "method": "pix"
+          },
+          {
+            "value": 10,
+            "name": "Decoração",
+            "type": "servico",
+            "method": "pix"
+          }
+        ],
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "date": "2025-12-10",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "obs": ""
+      },
+      {
+        "id": "8MuO5gtxXNbO9FC8IUnW",
+        "professionalName": "Gabi",
+        "obs": "",
+        "date": "2025-12-10",
+        "createdAt": "2025-12-10T20:26:43.721Z",
+        "clientName": "Soeli",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "total": 120,
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "value": 10,
+            "name": "Reparo"
+          },
+          {
+            "value": 90,
+            "type": "servico",
+            "method": "pix",
+            "name": "Esmaltação"
+          },
+          {
+            "method": "pix",
+            "type": "servico",
+            "value": 20,
+            "name": "Decoração"
+          }
+        ],
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "creatorEmail": "gabrielastephane11@gmail.com"
+      },
+      {
+        "id": "9Q4TeQ1aX785lRMshuqI",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "date": "2025-12-27",
+        "obs": "",
+        "professionalName": "fran",
+        "clientName": "regina",
+        "items": [
+          {
+            "value": 130,
+            "name": "selagem",
+            "method": "debito",
+            "type": "servico"
+          },
+          {
+            "value": 30,
+            "type": "produto",
+            "method": "debito",
+            "name": "produto selagem"
+          }
+        ],
+        "createdAt": "2025-12-27T15:36:57.489Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 160
+      },
+      {
+        "id": "AEqAmSZ4ajuxoCGh8H0n",
+        "items": [
+          {
+            "name": "tratamento escova",
+            "value": 150,
+            "method": "pix",
+            "type": "servico"
+          }
+        ],
+        "date": "2025-12-13",
+        "total": 150,
+        "clientName": "Jessica",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "obs": "",
+        "dateTs": "2025-12-13T03:00:00.000Z",
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-13T13:48:45.013Z"
+      },
+      {
+        "id": "ATXRXTUWjFViM77c8tM2",
+        "items": [
+          {
+            "name": "Designer sobrancelha",
+            "value": 50,
+            "type": "servico",
+            "method": "dinheiro"
+          }
+        ],
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "clientName": "Eloisa",
+        "obs": "",
+        "createdAt": "2025-12-20T19:48:42.761Z",
+        "total": 50,
+        "date": "2025-12-20",
+        "professionalName": "Gabi",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+      },
+      {
+        "id": "BV4LuZOydxs9DwPNbZhC",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "Catia",
+        "date": "2025-12-15",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "createdAt": "2025-12-15T14:19:16.666Z",
+        "total": 400,
+        "professionalName": "Fran",
+        "obs": "",
+        "items": [
+          {
+            "type": "servico",
+            "value": 300,
+            "name": "mechas",
+            "method": "pix"
+          },
+          {
+            "type": "produto",
+            "name": "produto mechas",
+            "value": 100,
+            "method": "pix"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com"
+      },
+      {
+        "id": "Bb9xWsJwh2zsMNnQ22Ho",
+        "professionalName": "lais",
+        "createdAt": "2025-12-26T21:15:50.465Z",
+        "items": [
+          {
+            "method": "dinheiro",
+            "name": "pe",
+            "value": 35,
+            "type": "servico"
+          }
+        ],
+        "total": 35,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "obs": "",
+        "date": "2025-12-26",
+        "clientName": "tania",
+        "creatorEmail": "frankokott@gmail.com"
+      },
+      {
+        "id": "BdptPcAJWXUBjZYYzZ4r",
+        "items": [
+          {
+            "value": 160,
+            "name": "Aplicação de cílios volume brasileiro",
+            "type": "servico",
+            "method": "credito_1x"
+          }
+        ],
+        "professionalName": "Cibele",
+        "clientName": "Carol",
+        "total": 160,
+        "dateTs": "2025-12-12T03:00:00.000Z",
+        "date": "2025-12-12",
+        "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1",
+        "createdAt": "2025-12-12T21:35:41.175Z",
+        "creatorEmail": "cibemarchi@gmail.com",
+        "obs": ""
+      },
+      {
+        "id": "Bs4DtP7rs6zeunOdZlpJ",
+        "dateTs": "2025-12-11T03:00:00.000Z",
+        "date": "2025-12-11",
+        "obs": "",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "total": 180,
+        "createdAt": "2025-12-12T00:44:34.066Z",
+        "professionalName": "Gabi",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "clientName": "Cintia Cavalli",
+        "items": [
+          {
+            "method": "pix",
+            "value": 90,
+            "type": "servico",
+            "name": "Esmaltação mão"
+          },
+          {
+            "method": "pix",
+            "name": "Esmaltação pé",
+            "value": 90,
+            "type": "servico"
+          }
+        ]
+      },
+      {
+        "id": "C24D2DoXU9F4w6wjcXbX",
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "createdAt": "2025-12-22T16:39:07.832Z",
+        "date": "2025-12-22",
+        "items": [
+          {
+            "name": "Brow lamination+tintura",
+            "value": 160,
+            "method": "credito_1x",
+            "type": "servico"
+          },
+          {
+            "name": "Esmaltação em gel + decoração",
+            "value": 110,
+            "type": "servico",
+            "method": "credito_1x"
+          }
+        ],
+        "clientName": "Larissa",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 270,
+        "professionalName": "Gabi",
+        "obs": ""
+      },
+      {
+        "id": "CAj0mNBWx2riDdIJVfY3",
+        "professionalName": "Fran",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "createdAt": "2025-12-15T18:24:38.456Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-15",
+        "total": 400,
+        "items": [
+          {
+            "value": 300,
+            "name": "mechas",
+            "type": "servico",
+            "method": "debito"
+          },
+          {
+            "type": "produto",
+            "name": "produto mechas",
+            "method": "debito",
+            "value": 100
+          }
+        ],
+        "obs": "",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "Andreia Kokott"
+      },
+      {
+        "id": "CesIbZkaZA3XKnEC027H",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 250,
+        "items": [
+          {
+            "name": "coloração",
+            "type": "servico",
+            "method": "pix",
+            "value": 200
+          },
+          {
+            "type": "produto",
+            "value": 50,
+            "method": "pix",
+            "name": "produto coloração"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-15",
+        "obs": "",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "professionalName": "Fran",
+        "clientName": "Eliane",
+        "createdAt": "2025-12-16T18:04:03.253Z"
+      },
+      {
+        "id": "CvfAoCTwHxjJs5RDMmly",
+        "total": 20,
+        "obs": "20 vale",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "date": "2025-12-10",
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "updatedAt": "2025-12-10T23:35:08.861Z",
+        "items": [
+          {
+            "method": "pix",
+            "type": "servico",
+            "name": "Caixa",
+            "value": 20
+          }
+        ],
+        "createdAt": "2025-12-10T23:34:38.224Z",
+        "clientName": "Caixinha",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1"
+      },
+      {
+        "id": "DO5Ek0AWnjLci5MGDzsb",
+        "date": "2025-12-23",
+        "creatorEmail": "frankokott@gmail.com",
+        "items": [
+          {
+            "method": "pix",
+            "name": "escova",
+            "type": "servico",
+            "value": 60
+          }
+        ],
+        "dateTs": "2025-12-23T03:00:00.000Z",
+        "total": 60,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "obs": "",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-23T12:40:00.775Z",
+        "clientName": "sirlene"
+      },
+      {
+        "id": "DXlptdT0r3qgDumZKmqu",
+        "clientName": "Josiane",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-20T22:50:53.399Z",
+        "date": "2025-12-20",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "professionalName": "lais",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "obs": "",
+        "total": 60,
+        "items": [
+          {
+            "value": 60,
+            "type": "servico",
+            "method": "pix",
+            "name": "pe e mao"
+          }
+        ]
+      },
+      {
+        "id": "DeDwywWfOV2eKrfvmbwu",
+        "createdAt": "2025-12-10T22:56:31.049Z",
+        "clientName": "Viviane",
+        "date": "2025-12-10",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "type": "servico",
+            "name": "Cliente me mandou de mimo de natal",
+            "method": "pix",
+            "value": 20
+          }
+        ],
+        "total": 20,
+        "obs": "",
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "professionalName": "Gabi"
+      },
+      {
+        "id": "E1IDWexyhqX5UKPYUapX",
+        "date": "2025-12-20",
+        "clientName": "Juliana",
+        "createdAt": "2025-12-20T19:49:05.381Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 120,
+        "items": [
+          {
+            "method": "pix",
+            "name": "Manutenção",
+            "type": "servico",
+            "value": 120
+          }
+        ],
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "obs": "",
+        "professionalName": "Gabi"
+      },
+      {
+        "id": "E9PgXeBqazOhl4p5GaDF",
+        "date": "2025-12-10",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "items": [
+          {
+            "method": "pix",
+            "value": 300,
+            "type": "servico",
+            "name": "Mechas"
+          },
+          {
+            "value": 100,
+            "name": "Produto",
+            "method": "dinheiro",
+            "type": "produto"
+          },
+          {
+            "value": 230,
+            "method": "dinheiro",
+            "type": "produto",
+            "name": "Afrodite"
+          },
+          {
+            "type": "servico",
+            "method": "dinheiro",
+            "name": "Corte",
+            "value": 100
+          }
+        ],
+        "total": 730,
+        "professionalName": "Fran",
+        "createdAt": "2025-12-10T23:26:00.718Z",
+        "clientName": "Fran",
+        "obs": "",
+        "dateTs": "2025-12-10T03:00:00.000Z"
+      },
+      {
+        "id": "ERWzmB7zXS4JObXuQRUN",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "items": [
+          {
+            "value": 120,
+            "method": "pix",
+            "name": "Selagem térmica",
+            "type": "servico"
+          },
+          {
+            "value": 30,
+            "method": "pix",
+            "name": "Produto",
+            "type": "produto"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "updatedAt": "2025-12-05T23:18:43.032Z",
+        "obs": "",
+        "total": 150,
+        "createdAt": "2025-12-05T23:15:11.010Z",
+        "dateTs": "2025-12-05T03:00:00.000Z",
+        "date": "2025-12-05",
+        "professionalName": "Fran",
+        "clientName": "Clau"
+      },
+      {
+        "id": "FISXrm6HLoYPlIRSxeut",
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "obs": "",
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 160,
+        "items": [
+          {
+            "value": 130,
+            "type": "servico",
+            "method": "pix",
+            "name": "selagem"
+          },
+          {
+            "name": "produto selagem",
+            "method": "pix",
+            "value": 30,
+            "type": "produto"
+          }
+        ],
+        "date": "2025-12-22",
+        "createdAt": "2025-12-22T18:54:10.791Z",
+        "clientName": "vivi"
+      },
+      {
+        "id": "G7bcOpJLi3Xo4nzUjrnC",
+        "clientName": "amanda",
+        "obs": "",
+        "total": 120,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "creatorEmail": "frankokott@gmail.com",
+        "items": [
+          {
+            "method": "pix",
+            "type": "servico",
+            "value": 120,
+            "name": "hidrolipidica"
+          }
+        ],
+        "date": "2025-12-27",
+        "createdAt": "2025-12-27T15:37:25.220Z",
+        "professionalName": "fran"
+      },
+      {
+        "id": "GRhIPHsZDVnvyQ2jYnbB",
+        "dateTs": "2025-12-18T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "obs": "50 sinal",
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "name": "Manutenção",
+            "value": 120
+          }
+        ],
+        "createdAt": "2025-12-19T01:12:03.943Z",
+        "total": 120,
+        "clientName": "Elaine",
+        "date": "2025-12-18",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+      },
+      {
+        "id": "IXqx7dzYdnsqg4hOrXSe",
+        "createdAt": "2025-12-26T18:25:53.820Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "total": 160,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "professionalName": "Fran",
+        "items": [
+          {
+            "method": "pix",
+            "name": "selagem",
+            "value": 130,
+            "type": "servico"
+          },
+          {
+            "value": 30,
+            "method": "pix",
+            "type": "produto",
+            "name": "produto selagem"
+          }
+        ],
+        "clientName": "julia",
+        "date": "2025-12-26"
+      },
+      {
+        "id": "Id7FH54ftKlyerzN6dcS",
+        "date": "2025-12-04",
+        "dateTs": "2025-12-04T03:00:00.000Z",
+        "createdAt": "2025-12-04T22:13:22.218Z",
+        "clientName": "Malu",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "obs": "",
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "Fran",
+        "items": [
+          {
+            "name": "Tratamento e escova",
+            "method": "pix",
+            "type": "servico",
+            "value": 130
+          },
+          {
+            "method": "pix",
+            "type": "produto",
+            "value": 20,
+            "name": "Produto tratamento"
+          }
+        ],
+        "total": 150
+      },
+      {
+        "id": "JFvcwf5g1lvRExyksxDo",
+        "clientName": "Cleia",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "method": "pix",
+            "type": "servico",
+            "name": "Manutenção",
+            "value": 120
+          }
+        ],
+        "dateTs": "2025-12-09T03:00:00.000Z",
+        "obs": "70,00 vale \n50,00 Pix",
+        "professionalName": "Gabi",
+        "total": 120,
+        "createdAt": "2025-12-09T13:41:07.143Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "date": "2025-12-09"
+      },
+      {
+        "id": "Jeguf8Z9aKeZeGk2vw4I",
+        "date": "2025-12-10",
+        "createdAt": "2025-12-10T23:23:51.775Z",
+        "total": 350,
+        "obs": "",
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "clientName": "Selma",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "items": [
+          {
+            "value": 250,
+            "method": "credito_2x",
+            "name": "Coloração",
+            "type": "servico"
+          },
+          {
+            "type": "produto",
+            "name": "Produto",
+            "method": "credito_2x",
+            "value": 100
+          }
+        ],
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "professionalName": "Fran"
+      },
+      {
+        "id": "KNDMvZPHCsVKZOYn8Qgf",
+        "total": 210,
+        "items": [
+          {
+            "name": "cortes",
+            "type": "servico",
+            "value": 210,
+            "method": "pix"
+          }
+        ],
+        "date": "2025-12-22",
+        "clientName": "helena e bethy",
+        "obs": "",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-22T18:54:48.668Z"
+      },
+      {
+        "id": "L23bc2njKZisF6UwF7h8",
+        "createdAt": "2025-12-06T11:54:16.276Z",
+        "total": 89,
+        "obs": "",
+        "items": [
+          {
+            "value": 89,
+            "method": "credito_1x",
+            "name": "Protetor térmico",
+            "type": "produto"
+          }
+        ],
+        "clientName": "Aline",
+        "date": "2025-12-06",
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "dateTs": "2025-12-06T03:00:00.000Z"
+      },
+      {
+        "id": "LRYpl8MFVkl3mW7J2YEQ",
+        "obs": "",
+        "items": [
+          {
+            "type": "servico",
+            "name": "Manutenção",
+            "value": 120,
+            "method": "pix"
+          },
+          {
+            "name": "Decoração",
+            "value": 20,
+            "method": "pix",
+            "type": "servico"
+          }
+        ],
+        "total": 140,
+        "date": "2025-12-20",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "createdAt": "2025-12-20T19:42:53.500Z",
+        "professionalName": "Gabi",
+        "clientName": "Daiane",
+        "dateTs": "2025-12-20T03:00:00.000Z"
+      },
+      {
+        "id": "LfdLJzwryOiljFoIkr9r",
+        "items": [
+          {
+            "name": "Selagem",
+            "method": "pix",
+            "type": "servico",
+            "value": 120
+          },
+          {
+            "value": 30,
+            "type": "produto",
+            "name": "Produto",
+            "method": "pix"
+          }
+        ],
+        "createdAt": "2025-12-10T23:22:34.050Z",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "total": 150,
+        "obs": "",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "clientName": "Sueli",
+        "professionalName": "Fran",
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "date": "2025-12-10"
+      },
+      {
+        "id": "M0TSYfyGyDkEc3gYfrvX",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "items": [
+          {
+            "method": "credito_1x",
+            "value": 130,
+            "type": "servico",
+            "name": "selagem"
+          },
+          {
+            "name": "produto selagem",
+            "method": "credito_1x",
+            "value": 30,
+            "type": "produto"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "total": 160,
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "date": "2025-12-15",
+        "clientName": "the",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-18T17:23:51.312Z"
+      },
+      {
+        "id": "M1HM9oBwRJjgL96jvKj2",
+        "date": "2025-12-19",
+        "items": [
+          {
+            "value": 90,
+            "name": "Esmaltação mão",
+            "type": "servico",
+            "method": "pix"
+          },
+          {
+            "type": "servico",
+            "value": 10,
+            "method": "pix",
+            "name": "Decoração"
+          },
+          {
+            "name": "Designer sobrancelha",
+            "value": 50,
+            "method": "pix",
+            "type": "servico"
+          }
+        ],
+        "clientName": "Ellen",
+        "createdAt": "2025-12-19T20:58:44.311Z",
+        "obs": "",
+        "total": 150,
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "professionalName": "Gabi"
+      },
+      {
+        "id": "MWgbpIgkH4tx1c9D1rIc",
+        "professionalName": "fran",
+        "items": [
+          {
+            "name": "escova",
+            "type": "servico",
+            "method": "debito",
+            "value": 60
+          }
+        ],
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "heloisa",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 60,
+        "obs": "",
+        "date": "2025-12-27",
+        "createdAt": "2025-12-27T15:36:18.862Z"
+      },
+      {
+        "id": "MmxB4mI6vTPO8lEvI98T",
+        "dateTs": "2025-12-12T03:00:00.000Z",
+        "clientName": "Fran kokott",
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "name": "Manutenção",
+            "value": 120
+          },
+          {
+            "method": "pix",
+            "type": "servico",
+            "name": "Reparo",
+            "value": 20
+          }
+        ],
+        "total": 140,
+        "professionalName": "Gabi",
+        "createdAt": "2025-12-12T23:51:16.928Z",
+        "obs": "",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "date": "2025-12-12",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+      },
+      {
+        "id": "N4IHmkEkn3iatfINqJCY",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "method": "pix",
+            "name": "Designer sobrancelha",
+            "type": "servico",
+            "value": 50
+          },
+          {
+            "value": 15,
+            "method": "pix",
+            "type": "servico",
+            "name": "Buço"
+          }
+        ],
+        "dateTs": "2025-12-01T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "clientName": "Fran",
+        "date": "2025-12-01",
+        "total": 65,
+        "createdAt": "2025-12-01T22:30:32.762Z",
+        "obs": ""
+      },
+      {
+        "id": "NozAzVgSusLo1v3ipGHB",
+        "items": [
+          {
+            "value": 35,
+            "method": "pix",
+            "name": "pe",
+            "type": "servico"
+          }
+        ],
+        "createdAt": "2025-12-26T21:16:22.630Z",
+        "total": 35,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "obs": "",
+        "clientName": "taiana",
+        "date": "2025-12-26",
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "lais"
+      },
+      {
+        "id": "O6Q4DlqX9IlOwPwvpbuC",
+        "createdAt": "2025-12-02T11:55:40.699Z",
+        "date": "2025-12-01",
+        "dateTs": "2025-12-01T03:00:00.000Z",
+        "obs": "",
+        "clientName": "Andressa",
+        "items": [
+          {
+            "name": "Selagem",
+            "method": "pix",
+            "type": "servico",
+            "value": 120
+          },
+          {
+            "value": 30,
+            "method": "pix",
+            "type": "produto",
+            "name": "Produto"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 150
+      },
+      {
+        "id": "OPOw32Lw2QDjgtiL5FEA",
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-04",
+        "obs": "",
+        "dateTs": "2025-12-04T03:00:00.000Z",
+        "createdAt": "2025-12-04T14:02:11.787Z",
+        "clientName": "Fernanda",
+        "items": [
+          {
+            "method": "credito_1x",
+            "value": 110,
+            "name": "Corte",
+            "type": "servico"
+          }
+        ],
+        "total": 110,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "professionalName": "Fran"
+      },
+      {
+        "id": "Q9r9sd6j6HWez9HKBV4z",
+        "date": "2025-12-26",
+        "obs": "",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 35,
+        "createdAt": "2025-12-26T21:16:06.849Z",
+        "items": [
+          {
+            "value": 35,
+            "name": "pe",
+            "type": "servico",
+            "method": "pix"
+          }
+        ],
+        "clientName": "dn ines",
+        "professionalName": "lais",
+        "creatorEmail": "frankokott@gmail.com"
+      },
+      {
+        "id": "QK1jKJTGoy2FDCl6w1on",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 160,
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "value": 130,
+            "name": "selagem"
+          },
+          {
+            "name": "produto selagem",
+            "value": 30,
+            "method": "pix",
+            "type": "produto"
+          }
+        ],
+        "date": "2025-12-19",
+        "createdAt": "2025-12-19T15:35:40.651Z",
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "obs": "",
+        "clientName": "carolaine souza"
+      },
+      {
+        "id": "QYMc9u3u3s3h0TUj4RwB",
+        "date": "2025-12-16",
+        "dateTs": "2025-12-16T03:00:00.000Z",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "obs": "100 vale",
+        "clientName": "Vale",
+        "items": [
+          {
+            "type": "servico",
+            "name": "Vale",
+            "value": 0.01,
+            "method": "pix"
+          }
+        ],
+        "total": 0.01,
+        "createdAt": "2025-12-16T20:37:47.342Z",
+        "professionalName": "Gabi"
+      },
+      {
+        "id": "QeSogHWIuS4FxzXjR1T1",
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "clientName": "deise",
+        "createdAt": "2025-12-22T19:30:12.382Z",
+        "date": "2025-12-22",
+        "professionalName": "Fran",
+        "obs": "",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 650,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "items": [
+          {
+            "value": 550,
+            "type": "servico",
+            "method": "dinheiro",
+            "name": "mehas"
+          },
+          {
+            "type": "produto",
+            "method": "dinheiro",
+            "value": 100,
+            "name": "produto mechas"
+          }
+        ]
+      },
+      {
+        "id": "RKbLz1cnoYxrWrJYkY9E",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "date": "2025-12-06",
+        "clientName": "Pamela prima",
+        "obs": "",
+        "createdAt": "2025-12-06T10:13:24.641Z",
+        "items": [
+          {
+            "value": 180,
+            "type": "servico",
+            "method": "pix",
+            "name": "Tratamento corte e escova"
+          }
+        ],
+        "total": 200,
+        "creatorEmail": "frankokott@gmail.com",
+        "dateTs": "2025-12-06T03:00:00.000Z"
+      },
+      {
+        "id": "RcoHpvw7e7gkbU6csksO",
+        "professionalName": "Fran",
+        "clientName": "Grazi",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "obs": "",
+        "createdAt": "2025-12-06T16:59:39.482Z",
+        "total": 530,
+        "creatorEmail": "frankokott@gmail.com",
+        "items": [
+          {
+            "name": "Mechas",
+            "value": 300,
+            "method": "credito_2x",
+            "type": "servico"
+          },
+          {
+            "value": 100,
+            "method": "credito_2x",
+            "type": "produto",
+            "name": "Produto mechas"
+          },
+          {
+            "value": 100,
+            "method": "credito_2x",
+            "type": "servico",
+            "name": "Selagem"
+          }
+        ],
+        "date": "2025-12-06",
+        "dateTs": "2025-12-06T03:00:00.000Z"
+      },
+      {
+        "id": "Ruchj3R9rS5UYEXyagYb",
+        "clientName": "Angélica",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "name": "Manutenção",
+            "method": "pix",
+            "type": "servico",
+            "value": 120
+          },
+          {
+            "name": "Reparo de unha",
+            "value": 17,
+            "method": "pix",
+            "type": "servico"
+          }
+        ],
+        "dateTs": "2025-12-01T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "obs": "",
+        "total": 137,
+        "createdAt": "2025-12-01T22:30:02.199Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "date": "2025-12-01"
+      },
+      {
+        "id": "SB4PWEnKm66tBuPbhxkg",
+        "date": "2025-12-05",
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "dateTs": "2025-12-05T03:00:00.000Z",
+        "clientName": "Dalila",
+        "createdAt": "2025-12-05T23:14:41.733Z",
+        "items": [
+          {
+            "type": "servico",
+            "name": "Selagem",
+            "method": "pix",
+            "value": 130
+          },
+          {
+            "name": "Produto",
+            "method": "pix",
+            "type": "produto",
+            "value": 30
+          }
+        ],
+        "total": 160,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "professionalName": "Fran"
+      },
+      {
+        "id": "SLlqFtjySt0FzYCbbubQ",
+        "items": [
+          {
+            "name": "Manutenção",
+            "value": 120,
+            "type": "servico",
+            "method": "pix"
+          }
+        ],
+        "dateTs": "2025-12-18T03:00:00.000Z",
+        "createdAt": "2025-12-18T14:44:11.111Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "clientName": "Heloisa",
+        "date": "2025-12-18",
+        "obs": "50 sinal",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "professionalName": "Gabi",
+        "total": 120
+      },
+      {
+        "id": "SvOOVpQxZ2776lDoeNcJ",
+        "dateTs": "2025-12-01T03:00:00.000Z",
+        "items": [
+          {
+            "value": 120,
+            "method": "pix",
+            "name": "Manutenção",
+            "type": "servico"
+          }
+        ],
+        "total": 120,
+        "obs": "",
+        "professionalName": "Gabi",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "date": "2025-12-01",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "createdAt": "2025-12-01T22:28:30.417Z",
+        "clientName": "Ny"
+      },
+      {
+        "id": "TWczpHresXlknExbuN2x",
+        "obs": "",
+        "items": [
+          {
+            "type": "servico",
+            "name": "selagem",
+            "value": 130,
+            "method": "credito_1x"
+          },
+          {
+            "method": "credito_1x",
+            "type": "produto",
+            "name": "produto selagem",
+            "value": 30
+          },
+          {
+            "name": "corte",
+            "value": 100,
+            "method": "credito_1x",
+            "type": "servico"
+          }
+        ],
+        "date": "2025-12-15",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "total": 260,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "createdAt": "2025-12-16T23:14:05.258Z",
+        "clientName": "Nivo",
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com"
+      },
+      {
+        "id": "UIqk5AGYIty1G9U5Oi1s",
+        "createdAt": "2025-12-27T13:46:27.296Z",
+        "obs": "",
+        "professionalName": "Gabi",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "type": "servico",
+            "method": "dinheiro",
+            "value": 90,
+            "name": "Esmaltação mão"
+          }
+        ],
+        "date": "2025-12-27",
+        "clientName": "Helo",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 90
+      },
+      {
+        "id": "ULoMBm7BjRahl96vkNki",
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "Fran",
+        "items": [
+          {
+            "name": "gloss",
+            "method": "pix",
+            "type": "servico",
+            "value": 140
+          },
+          {
+            "type": "produto",
+            "value": 60,
+            "method": "pix",
+            "name": "produto gloss"
+          }
+        ],
+        "createdAt": "2025-12-23T19:08:34.887Z",
+        "total": 200,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "dateTs": "2025-12-23T03:00:00.000Z",
+        "date": "2025-12-23",
+        "obs": "",
+        "clientName": "rubia"
+      },
+      {
+        "id": "UW6wG9h6FECW8TW1an5T",
+        "items": [
+          {
+            "value": 120,
+            "name": "Manutenção",
+            "method": "pix",
+            "type": "servico"
+          }
+        ],
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "date": "2025-12-12",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "dateTs": "2025-12-12T03:00:00.000Z",
+        "total": 120,
+        "clientName": "Thais Barciki",
+        "obs": "",
+        "createdAt": "2025-12-12T23:52:35.005Z",
+        "professionalName": "Gabi"
+      },
+      {
+        "id": "Uff4OxYUx5FYuOOy95ru",
+        "total": 180,
+        "items": [
+          {
+            "type": "servico",
+            "value": 150,
+            "name": "Selagem",
+            "method": "credito_1x"
+          },
+          {
+            "name": "Produto selagem",
+            "type": "produto",
+            "value": 30,
+            "method": "credito_1x"
+          }
+        ],
+        "professionalName": "Fran",
+        "date": "2025-12-06",
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "clientName": "Lana",
+        "obs": "",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "createdAt": "2025-12-06T17:01:25.777Z"
+      },
+      {
+        "id": "Unihj90UkcQBlXKPlV1K",
+        "professionalName": "Gabi",
+        "clientName": "Dayene",
+        "date": "2025-12-16",
+        "createdAt": "2025-12-17T17:06:58.273Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 120,
+        "dateTs": "2025-12-16T03:00:00.000Z",
+        "items": [
+          {
+            "value": 120,
+            "method": "pix",
+            "type": "servico",
+            "name": "Manutenção"
+          }
+        ],
+        "obs": "34 sinal"
+      },
+      {
+        "id": "UvEWTJp9owyuTrsWaih2",
+        "date": "2025-12-19",
+        "items": [
+          {
+            "name": "corte",
+            "method": "debito",
+            "type": "servico",
+            "value": 110
+          }
+        ],
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 110,
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-18T18:21:28.809Z",
+        "obs": "",
+        "professionalName": "Fran",
+        "clientName": "tia su"
+      },
+      {
+        "id": "VI5B2THjJeLmgcsyQjBz",
+        "professionalName": "Fran",
+        "date": "2025-12-15",
+        "clientName": "valquiria dos santos",
+        "createdAt": "2025-12-17T20:03:10.767Z",
+        "obs": "",
+        "total": 160,
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "items": [
+          {
+            "type": "servico",
+            "value": 130,
+            "name": "selagem",
+            "method": "credito_1x"
+          },
+          {
+            "value": 30,
+            "type": "produto",
+            "name": "produto selagem",
+            "method": "credito_1x"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2"
+      },
+      {
+        "id": "VhzJq9FrTgUa7uZoqSCX",
+        "obs": "",
+        "createdAt": "2025-12-03T13:52:24.104Z",
+        "dateTs": "2025-12-03T03:00:00.000Z",
+        "total": 40,
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "clientName": "Elaine",
+        "items": [
+          {
+            "method": "pix",
+            "value": 40,
+            "name": "Produto",
+            "type": "produto"
+          }
+        ],
+        "date": "2025-12-03",
+        "professionalName": "Fran",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1"
+      },
+      {
+        "id": "VpgiFlYOlPcudylpdC67",
+        "total": 120,
+        "obs": "- 50,00 sinal",
+        "professionalName": "Gabi",
+        "clientName": "Luzia",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "dateTs": "2025-12-11T03:00:00.000Z",
+        "createdAt": "2025-12-12T00:44:00.551Z",
+        "items": [
+          {
+            "type": "servico",
+            "method": "debito",
+            "value": 120,
+            "name": "Manutenção"
+          }
+        ],
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "date": "2025-12-11"
+      },
+      {
+        "id": "W13V4jZhBR2r4gm1SN7m",
+        "items": [
+          {
+            "name": "Esmaltação pé",
+            "method": "pix",
+            "type": "servico",
+            "value": 90
+          }
+        ],
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "total": 90,
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "clientName": "Cibele",
+        "date": "2025-12-22",
+        "professionalName": "Gabi",
+        "createdAt": "2025-12-22T21:47:38.110Z",
+        "obs": "",
+        "creatorEmail": "gabrielastephane11@gmail.com"
+      },
+      {
+        "id": "WJmWswt5ZJq3v1uZaBPs",
+        "updatedAt": "2025-12-06T16:37:29.566Z",
+        "dateTs": "2025-12-04T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "obs": "Esmaltação Duda",
+        "clientName": "Rita",
+        "createdAt": "2025-12-04T21:44:47.399Z",
+        "total": 30,
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "items": [
+          {
+            "type": "servico",
+            "value": 30,
+            "name": "Esmaltação infantil",
+            "method": "credito_1x"
+          }
+        ],
+        "date": "2025-12-04"
+      },
+      {
+        "id": "WKY5dImvRvMPUl2kcuzi",
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "items": [
+          {
+            "name": "Selagem",
+            "method": "pix",
+            "value": 170,
+            "type": "servico"
+          },
+          {
+            "name": "Produto selagem",
+            "value": 30,
+            "method": "credito_1x",
+            "type": "produto"
+          }
+        ],
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "createdAt": "2025-12-09T13:57:35.528Z",
+        "date": "2025-12-09",
+        "dateTs": "2025-12-09T03:00:00.000Z",
+        "clientName": "Eliane",
+        "professionalName": "Fran",
+        "total": 200
+      },
+      {
+        "id": "WtXdJTEWveDNkRHbMBQt",
+        "total": 150,
+        "obs": "-50,00 sinal",
+        "createdAt": "2025-12-12T23:52:03.290Z",
+        "professionalName": "Gabi",
+        "date": "2025-12-12",
+        "clientName": "Leiriane",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "value": 150,
+            "method": "dinheiro",
+            "type": "servico",
+            "name": "Banho de gel"
+          }
+        ],
+        "dateTs": "2025-12-12T03:00:00.000Z",
+        "creatorEmail": "gabrielastephane11@gmail.com"
+      },
+      {
+        "id": "XnzdwDneb9zEMQXjMQkt",
+        "items": [
+          {
+            "type": "servico",
+            "value": 170,
+            "method": "pix",
+            "name": "Aplicação"
+          },
+          {
+            "name": "Decoração",
+            "method": "pix",
+            "type": "servico",
+            "value": 10
+          }
+        ],
+        "createdAt": "2025-12-13T19:43:37.389Z",
+        "date": "2025-12-13",
+        "clientName": "Brun",
+        "dateTs": "2025-12-13T03:00:00.000Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "professionalName": "Gabi",
+        "total": 180,
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "obs": ""
+      },
+      {
+        "id": "YRW4MR5VLJpSz44ocWQG",
+        "clientName": "GG",
+        "dateTs": "2025-12-05T03:00:00.000Z",
+        "updatedAt": "2025-12-05T23:17:03.238Z",
+        "professionalName": "Fran",
+        "date": "2025-12-05",
+        "obs": "",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 110,
+        "createdAt": "2025-12-05T23:15:33.526Z",
+        "items": [
+          {
+            "type": "servico",
+            "name": "Corte",
+            "method": "pix",
+            "value": 110
+          }
+        ]
+      },
+      {
+        "id": "YkrgKvBmZfyIROo4Ta6N",
+        "date": "2025-12-10",
+        "clientName": "Cristina",
+        "createdAt": "2025-12-10T23:21:45.777Z",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "total": 390,
+        "items": [
+          {
+            "name": "Selagem",
+            "method": "pix",
+            "type": "servico",
+            "value": 250
+          },
+          {
+            "method": "pix",
+            "name": "Produto",
+            "value": 50,
+            "type": "produto"
+          },
+          {
+            "name": "Afrodite",
+            "value": 90,
+            "method": "pix",
+            "type": "produto"
+          }
+        ],
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "professionalName": "Fran",
+        "obs": ""
+      },
+      {
+        "id": "Ymb1wLQn6tt76gA7x02q",
+        "professionalName": "Fran",
+        "clientName": "Duda",
+        "items": [
+          {
+            "method": "pix",
+            "type": "servico",
+            "name": "Corte",
+            "value": 110
+          }
+        ],
+        "total": 110,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "date": "2025-12-06",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-06T10:10:04.066Z",
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "obs": ""
+      },
+      {
+        "id": "Z3AiOyQEPj9zz43bQgjq",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "professionalName": "Gabi",
+        "dateTs": "2025-12-01T03:00:00.000Z",
+        "date": "2025-12-01",
+        "total": 310,
+        "obs": "",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "createdAt": "2025-12-01T22:29:22.008Z",
+        "clientName": "Rita",
+        "items": [
+          {
+            "method": "credito_2x",
+            "type": "servico",
+            "value": 50,
+            "name": "Designer sobrancelha"
+          },
+          {
+            "name": "Esmaltação Pé",
+            "method": "credito_2x",
+            "value": 90,
+            "type": "servico"
+          },
+          {
+            "type": "servico",
+            "name": "Alongamento fibra",
+            "method": "credito_2x",
+            "value": 170
+          }
+        ]
+      },
+      {
+        "id": "ZLz8UorbWApkCKYCRkFb",
+        "createdAt": "2025-12-06T11:54:38.253Z",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "Helnice",
+        "total": 149,
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-06",
+        "professionalName": "Fran",
+        "obs": "",
+        "items": [
+          {
+            "method": "debito",
+            "name": "Kit crescimento",
+            "value": 149,
+            "type": "produto"
+          }
+        ]
+      },
+      {
+        "id": "Zfs8wuRaDiupHOoNbvDZ",
+        "items": [
+          {
+            "name": "Aplicação cílios volume egípcio",
+            "value": 160,
+            "type": "servico",
+            "method": "pix"
+          }
+        ],
+        "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1",
+        "clientName": "Eluzemar",
+        "creatorEmail": "cibemarchi@gmail.com",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "createdAt": "2025-12-20T16:13:21.051Z",
+        "date": "2025-12-20",
+        "professionalName": "Cibele",
+        "total": 160,
+        "obs": ""
+      },
+      {
+        "id": "aNx6f5Cm7j90xR488IrS",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "dateTs": "2025-12-03T03:00:00.000Z",
+        "date": "2025-12-03",
+        "createdAt": "2025-12-03T14:00:20.712Z",
+        "items": [
+          {
+            "name": "Tratamento escova",
+            "method": "credito_1x",
+            "type": "servico",
+            "value": 100
+          }
+        ],
+        "total": 100,
+        "clientName": "Yasmin"
+      },
+      {
+        "id": "aTGgd7PlPXcUF7x3TdXa",
+        "clientName": "Aline",
+        "professionalName": "Gabi",
+        "obs": "",
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "total": 120,
+        "items": [
+          {
+            "name": "Decoração",
+            "method": "pix",
+            "type": "servico",
+            "value": 120
+          }
+        ],
+        "createdAt": "2025-12-10T20:27:06.998Z",
+        "date": "2025-12-10",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+      },
+      {
+        "id": "appAquZ6XiWnKaYnmAgI",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "items": [
+          {
+            "method": "credito_1x",
+            "name": "corte",
+            "value": 110,
+            "type": "servico"
+          }
+        ],
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 110,
+        "createdAt": "2025-12-20T13:42:55.490Z",
+        "professionalName": "Fran",
+        "clientName": "elisa yamaguch",
+        "obs": "",
+        "date": "2025-12-20"
+      },
+      {
+        "id": "bufLzszLAYUaiqlnFBEc",
+        "date": "2025-12-09",
+        "total": 560,
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com",
+        "dateTs": "2025-12-09T03:00:00.000Z",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "items": [
+          {
+            "method": "credito_3x",
+            "value": 460,
+            "name": "Mechas",
+            "type": "servico"
+          },
+          {
+            "value": 100,
+            "method": "pix",
+            "type": "produto",
+            "name": "Produto mechas"
+          }
+        ],
+        "clientName": "Fernanda",
+        "createdAt": "2025-12-09T13:58:15.151Z",
+        "obs": ""
+      },
+      {
+        "id": "dcUqkNpgZ9cu9knsVfZa",
+        "professionalName": "Fran",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "gabriela misga",
+        "total": 250,
+        "date": "2025-12-15",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-16T18:05:45.290Z",
+        "obs": "",
+        "items": [
+          {
+            "value": 200,
+            "name": "coloração",
+            "type": "servico",
+            "method": "pix"
+          },
+          {
+            "method": "pix",
+            "type": "produto",
+            "name": "produto coloração",
+            "value": 50
+          }
+        ]
+      },
+      {
+        "id": "duwdVRrIn4j4r2IOrCp4",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "total": 170,
+        "date": "2025-12-06",
+        "professionalName": "Cibele",
+        "clientName": "Melissa",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "createdAt": "2025-12-06T23:10:21.681Z",
+        "obs": "",
+        "items": [
+          {
+            "name": "Aplicação de cílios Fox",
+            "value": 170,
+            "type": "servico",
+            "method": "pix"
+          }
+        ]
+      },
+      {
+        "id": "e0ildjEtjrtu1XhGnQTe",
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-15",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-16T18:04:46.052Z",
+        "total": 250,
+        "obs": "",
+        "clientName": "julia misga",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "items": [
+          {
+            "name": "coloração",
+            "type": "servico",
+            "method": "pix",
+            "value": 200
+          },
+          {
+            "name": "produto coloracaoo",
+            "method": "pix",
+            "type": "produto",
+            "value": 50
+          }
+        ]
+      },
+      {
+        "id": "eDXlAL6cV734BzbakrlG",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "dateTs": "2025-12-23T03:00:00.000Z",
+        "date": "2025-12-23",
+        "items": [
+          {
+            "type": "servico",
+            "value": 60,
+            "method": "pix",
+            "name": "Designer de sobrancelha"
+          }
+        ],
+        "clientName": "Vanesca",
+        "professionalName": "Gabi",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 60,
+        "createdAt": "2025-12-23T21:02:45.942Z",
+        "obs": ""
+      },
+      {
+        "id": "eGVP5zrQdD5nYz1rt6QE",
+        "dateTs": "2025-12-18T03:00:00.000Z",
+        "clientName": "Manu Mattos",
+        "createdAt": "2025-12-18T14:42:05.255Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "date": "2025-12-18",
+        "items": [
+          {
+            "type": "servico",
+            "method": "credito_1x",
+            "name": "Manutenção",
+            "value": 120
+          },
+          {
+            "type": "servico",
+            "value": 40,
+            "method": "pix",
+            "name": "Decoração"
+          }
+        ],
+        "total": 160,
+        "obs": "Forma de pagamento: \n50,00 Pix \n110,00 crédito",
+        "professionalName": "Gabi",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+      },
+      {
+        "id": "eaR3wtNyc9vTju3SX8EF",
+        "clientName": "Lais",
+        "total": 70,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "items": [
+          {
+            "type": "servico",
+            "value": 70,
+            "name": "Tratamento e escova",
+            "method": "pix"
+          }
+        ],
+        "date": "2025-12-06",
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-06T10:10:27.455Z",
+        "obs": "",
+        "professionalName": "Fran"
+      },
+      {
+        "id": "efQS7rwRPgRYLcZOfDJg",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 120,
+        "createdAt": "2025-12-19T20:57:42.924Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "professionalName": "Gabi",
+        "items": [
+          {
+            "name": "Manutenção",
+            "method": "pix",
+            "value": 120,
+            "type": "servico"
+          }
+        ],
+        "date": "2025-12-19",
+        "obs": "",
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "clientName": "Camila"
+      },
+      {
+        "id": "efSHF0f5I1eOpdroy2Py",
+        "items": [
+          {
+            "type": "servico",
+            "value": 160,
+            "name": "Aplicação cílios volume egípcio",
+            "method": "dinheiro"
+          }
+        ],
+        "date": "2025-12-20",
+        "obs": "Pagou 150,00 em dinheiro e 10,00 no pix para o salão.",
+        "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "professionalName": "Cibele",
+        "clientName": "Ágata",
+        "creatorEmail": "cibemarchi@gmail.com",
+        "total": 160,
+        "createdAt": "2025-12-20T21:36:59.860Z"
+      },
+      {
+        "id": "f2UMUX8YUz52dD6WAzi4",
+        "dateTs": "2025-12-04T03:00:00.000Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 250,
+        "clientName": "Luciane",
+        "professionalName": "Fran",
+        "obs": "",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "createdAt": "2025-12-04T22:12:50.035Z",
+        "items": [
+          {
+            "name": "Selagem térmica e corte",
+            "method": "pix",
+            "value": 220,
+            "type": "servico"
+          },
+          {
+            "name": "Produto selagem",
+            "value": 30,
+            "type": "produto",
+            "method": "pix"
+          }
+        ],
+        "date": "2025-12-04"
+      },
+      {
+        "id": "fOOpCMnXGUFkmERqhkNA",
+        "clientName": "Geni",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "dateTs": "2025-12-23T03:00:00.000Z",
+        "total": 197,
+        "date": "2025-12-23",
+        "obs": "",
+        "items": [
+          {
+            "value": 90,
+            "name": "Esmaltação mao",
+            "method": "pix",
+            "type": "servico"
+          },
+          {
+            "name": "Reparo de unha",
+            "method": "pix",
+            "type": "servico",
+            "value": 17
+          },
+          {
+            "value": 90,
+            "name": "Esmaltação pé",
+            "type": "servico",
+            "method": "pix"
+          }
+        ],
+        "createdAt": "2025-12-23T21:01:26.006Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "professionalName": "Gabi"
+      },
+      {
+        "id": "fmAH2pKLav1fhCos1Z3H",
+        "createdAt": "2025-12-26T19:47:17.237Z",
+        "obs": "",
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-26",
+        "professionalName": "Fran",
+        "total": 120,
+        "items": [
+          {
+            "value": 120,
+            "method": "pix",
+            "name": "tratamento",
+            "type": "servico"
+          }
+        ],
+        "clientName": "hacmone",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2"
+      },
+      {
+        "id": "fs1itdAqO2HtJFiscxcM",
+        "clientName": "Cibeli",
+        "createdAt": "2025-12-10T23:27:23.892Z",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "date": "2025-12-09",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "professionalName": "Fran",
+        "items": [
+          {
+            "method": "pix",
+            "type": "servico",
+            "name": "Selagem",
+            "value": 130
+          },
+          {
+            "value": 30,
+            "method": "pix",
+            "type": "produto",
+            "name": "Produto"
+          }
+        ],
+        "dateTs": "2025-12-09T03:00:00.000Z",
+        "total": 160,
+        "obs": ""
+      },
+      {
+        "id": "gTxKDfb6gb7cddapW5O3",
+        "date": "2025-12-26",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "obs": "",
+        "professionalName": "Gabi",
+        "createdAt": "2025-12-26T21:57:51.259Z",
+        "items": [
+          {
+            "type": "servico",
+            "name": "Alongamento + decoração",
+            "value": 180,
+            "method": "pix"
+          }
+        ],
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "clientName": "Andreia",
+        "total": 180
+      },
+      {
+        "id": "gUEgGSHJkpJ69xmI6q06",
+        "total": 700,
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "items": [
+          {
+            "method": "pix",
+            "value": 600,
+            "type": "servico",
+            "name": "mechas"
+          },
+          {
+            "value": 100,
+            "method": "pix",
+            "name": "produto mechas",
+            "type": "produto"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-20",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-21T15:38:23.636Z",
+        "clientName": "hacmone ribeiro",
+        "obs": ""
+      },
+      {
+        "id": "gjkxva884qvqBCqV9VtS",
+        "clientName": "Heloisa Alves Bejes",
+        "total": 120,
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "createdAt": "2025-12-02T20:10:36.450Z",
+        "items": [
+          {
+            "type": "servico",
+            "value": 120,
+            "method": "pix",
+            "name": "Manutenção"
+          }
+        ],
+        "obs": "",
+        "dateTs": "2025-12-02T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "date": "2025-12-02"
+      },
+      {
+        "id": "gsdEWGVQGJENiohCn5EQ",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "date": "2025-12-19",
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "obs": "",
+        "total": 150,
+        "creatorEmail": "frankokott@gmail.com",
+        "clientName": "malu ogg",
+        "createdAt": "2025-12-19T18:50:33.800Z",
+        "items": [
+          {
+            "type": "servico",
+            "value": 150,
+            "method": "pix",
+            "name": "penteado"
+          }
+        ]
+      },
+      {
+        "id": "hPEp3Uo01xjaq0QmuHtt",
+        "date": "2025-12-02",
+        "total": 120,
+        "items": [
+          {
+            "method": "pix",
+            "name": "Manutenção",
+            "value": 120,
+            "type": "servico"
+          }
+        ],
+        "createdAt": "2025-12-02T15:27:48.259Z",
+        "obs": "-50,00 sinal",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "dateTs": "2025-12-02T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "clientName": "Pamela"
+      },
+      {
+        "id": "iP4w1xfyVHXh0iFhIJP8",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "date": "2025-12-19",
+        "clientName": "ana carolina coradassi",
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "total": 200,
+        "createdAt": "2025-12-19T13:47:20.239Z",
+        "items": [
+          {
+            "method": "pix",
+            "name": "selagem termica",
+            "value": 170,
+            "type": "servico"
+          },
+          {
+            "name": "produto selagem",
+            "method": "pix",
+            "value": 30,
+            "type": "produto"
+          }
+        ],
+        "professionalName": "Fran",
+        "dateTs": "2025-12-19T03:00:00.000Z"
+      },
+      {
+        "id": "iekBETmpavLm01JaH9ir",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-11T17:42:12.874Z",
+        "date": "2025-12-11",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 110,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "Carol (Gleice)",
+        "dateTs": "2025-12-11T03:00:00.000Z",
+        "obs": "",
+        "items": [
+          {
+            "value": 110,
+            "name": "Corte",
+            "type": "servico",
+            "method": "pix"
+          }
+        ]
+      },
+      {
+        "id": "iqw8Yp52TVBKa1oNo1Vr",
+        "date": "2025-12-20",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "items": [
+          {
+            "method": "pix",
+            "name": "pe e mao",
+            "value": 60,
+            "type": "servico"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 60,
+        "obs": "",
+        "professionalName": "lais",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "mariana",
+        "createdAt": "2025-12-20T22:51:13.759Z"
+      },
+      {
+        "id": "j7S3cvxB77OZIyxaangL",
+        "professionalName": "Gabi",
+        "items": [
+          {
+            "name": "Banho de gel",
+            "value": 160,
+            "method": "pix",
+            "type": "servico"
+          }
+        ],
+        "obs": "",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "date": "2025-12-04",
+        "createdAt": "2025-12-04T21:45:37.183Z",
+        "dateTs": "2025-12-04T03:00:00.000Z",
+        "clientName": "Jessyca Jorge",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "total": 160
+      },
+      {
+        "id": "kDMN1bmH8cTE3zsaLDz1",
+        "items": [
+          {
+            "value": 150,
+            "method": "pix",
+            "name": "tratamento esvova",
+            "type": "servico"
+          }
+        ],
+        "obs": "",
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "Fran",
+        "total": 150,
+        "clientName": "cibele",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "createdAt": "2025-12-23T12:40:21.003Z",
+        "date": "2025-12-23",
+        "dateTs": "2025-12-23T03:00:00.000Z"
+      },
+      {
+        "id": "l44zlPyeILiRNbJKxHCE",
+        "date": "2025-12-22",
+        "createdAt": "2025-12-22T16:39:29.894Z",
+        "total": 120,
+        "clientName": "Cintia",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "professionalName": "Gabi",
+        "items": [
+          {
+            "value": 120,
+            "name": "Manutenção",
+            "method": "credito_1x",
+            "type": "servico"
+          }
+        ],
+        "obs": ""
+      },
+      {
+        "id": "lYDJ49lK9VRNE1SyHxXx",
+        "total": 160,
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "name": "Selagem",
+            "value": 130
+          }
+        ],
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "date": "2025-12-06",
+        "createdAt": "2025-12-06T10:11:32.111Z",
+        "professionalName": "Fran",
+        "obs": "",
+        "clientName": "Vanessa",
+        "creatorEmail": "frankokott@gmail.com"
+      },
+      {
+        "id": "mEtA1pk5uRYlNgiOpo77",
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "value": 120,
+            "name": "Manutenção"
+          },
+          {
+            "name": "Esmaltação pé",
+            "type": "servico",
+            "method": "pix",
+            "value": 90
+          }
+        ],
+        "date": "2025-12-23",
+        "createdAt": "2025-12-24T00:48:08.064Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "clientName": "Cleia",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "total": 210,
+        "professionalName": "Gabi",
+        "obs": ""
+      },
+      {
+        "id": "mj1tLNPklr6ScowvyQ61",
+        "createdAt": "2025-12-20T12:24:08.751Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "Fran",
+        "clientName": "luzia alves",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 50,
+        "items": [
+          {
+            "type": "servico",
+            "method": "debito",
+            "value": 50,
+            "name": "escova"
+          }
+        ],
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "date": "2025-12-19",
+        "obs": ""
+      },
+      {
+        "id": "n08D8VjjPZygQzvzBeJl",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "createdAt": "2025-12-10T23:31:02.048Z",
+        "date": "2025-12-09",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "professionalName": "Fran",
+        "clientName": "Marcia",
+        "obs": "",
+        "dateTs": "2025-12-09T03:00:00.000Z",
+        "items": [
+          {
+            "method": "credito_3x",
+            "value": 370,
+            "name": "Selagem",
+            "type": "servico"
+          },
+          {
+            "value": 30,
+            "name": "Produto",
+            "method": "credito_3x",
+            "type": "produto"
+          }
+        ],
+        "total": 400
+      },
+      {
+        "id": "n1QbXgXBn3NckF25eYyf",
+        "professionalName": "Fran",
+        "clientName": "Isabela",
+        "items": [
+          {
+            "type": "servico",
+            "value": 240,
+            "name": "Selagem e corte",
+            "method": "credito_1x"
+          },
+          {
+            "type": "produto",
+            "value": 30,
+            "name": "Produto selagem",
+            "method": "credito_1x"
+          }
+        ],
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-06T17:00:46.492Z",
+        "total": 270,
+        "date": "2025-12-06",
+        "obs": ""
+      },
+      {
+        "id": "n7NjZpYgeW2f2dX8GWbU",
+        "obs": "",
+        "dateTs": "2025-12-19T03:00:00.000Z",
+        "createdAt": "2025-12-19T17:49:18.159Z",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 200,
+        "creatorEmail": "frankokott@gmail.com",
+        "date": "2025-12-19",
+        "clientName": "ariele santos",
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "name": "tratamento e corte",
+            "value": 200
+          }
+        ]
+      },
+      {
+        "id": "niO7delCqS0ACDcMlotk",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "date": "2025-12-13",
+        "clientName": "Sueli Schultz",
+        "items": [
+          {
+            "value": 400,
+            "method": "debito",
+            "type": "servico",
+            "name": "mechas"
+          },
+          {
+            "type": "produto",
+            "method": "pix",
+            "value": 100,
+            "name": "produto mechas"
+          }
+        ],
+        "obs": "",
+        "total": 500,
+        "dateTs": "2025-12-13T03:00:00.000Z",
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-13T13:47:45.363Z",
+        "professionalName": "Fran"
+      },
+      {
+        "id": "pcBzSnn5b6QBzJIckSCg",
+        "items": [
+          {
+            "type": "produto",
+            "name": "Produto Olenka",
+            "value": 129,
+            "method": "pix"
+          }
+        ],
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "createdAt": "2025-12-10T23:27:48.399Z",
+        "dateTs": "2025-12-09T03:00:00.000Z",
+        "total": 129,
+        "obs": "",
+        "date": "2025-12-09",
+        "professionalName": "Fran",
+        "clientName": "Camila",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1"
+      },
+      {
+        "id": "poP6ihy1Mg0PTYFNb4Rh",
+        "total": 90,
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "date": "2025-12-12",
+        "professionalName": "Gabi",
+        "items": [
+          {
+            "value": 90,
+            "name": "Esmaltação mão",
+            "method": "pix",
+            "type": "servico"
+          }
+        ],
+        "clientName": "Marcelli Kokot",
+        "createdAt": "2025-12-12T14:58:51.819Z",
+        "obs": "",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "dateTs": "2025-12-12T03:00:00.000Z"
+      },
+      {
+        "id": "r7NB7kybZcztjYy6uDNK",
+        "professionalName": "Gabi",
+        "dateTs": "2025-12-23T03:00:00.000Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "total": 220,
+        "clientName": "Stephanie",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "obs": "",
+        "items": [
+          {
+            "value": 130,
+            "method": "pix",
+            "type": "servico",
+            "name": "Manutenção+decoração"
+          },
+          {
+            "method": "pix",
+            "type": "servico",
+            "name": "Esmaltação pé",
+            "value": 90
+          }
+        ],
+        "date": "2025-12-23",
+        "createdAt": "2025-12-23T15:10:02.823Z"
+      },
+      {
+        "id": "sC4X3j7ZR67WbIyzsA8P",
+        "professionalName": "Fran",
+        "total": 160,
+        "createdAt": "2025-12-10T23:28:20.118Z",
+        "dateTs": "2025-12-09T03:00:00.000Z",
+        "date": "2025-12-09",
+        "obs": "Vale 160",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "items": [
+          {
+            "value": 130,
+            "type": "servico",
+            "name": "Selagem",
+            "method": "pix"
+          },
+          {
+            "method": "pix",
+            "value": 30,
+            "type": "produto",
+            "name": "Produto"
+          }
+        ],
+        "clientName": "Mari",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1"
+      },
+      {
+        "id": "sDZQcIHG01Q3xkRBt8ET",
+        "total": 300,
+        "obs": "",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "items": [
+          {
+            "type": "servico",
+            "value": 200,
+            "name": "Mechas",
+            "method": "pix"
+          },
+          {
+            "type": "produto",
+            "method": "pix",
+            "value": 100,
+            "name": "Produto"
+          }
+        ],
+        "createdAt": "2025-12-06T22:41:27.650Z",
+        "clientName": "Mariana",
+        "professionalName": "Fran",
+        "dateTs": "2025-12-06T03:00:00.000Z",
+        "date": "2025-12-06",
+        "creatorEmail": "djmkbrasil@gmail.com"
+      },
+      {
+        "id": "sJ3qaKQKxslMEp0S49XQ",
+        "dateTs": "2025-12-18T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "obs": "",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "clientName": "Cris Mattos",
+        "createdAt": "2025-12-18T14:36:51.896Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "total": 120,
+        "date": "2025-12-18",
+        "items": [
+          {
+            "value": 120,
+            "method": "credito_1x",
+            "type": "servico",
+            "name": "Manutenção"
+          }
+        ]
+      },
+      {
+        "id": "sdHXj5grOUDfYPXJGZzS",
+        "obs": "",
+        "professionalName": "Gabi",
+        "date": "2025-12-04",
+        "dateTs": "2025-12-04T03:00:00.000Z",
+        "total": 90,
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "items": [
+          {
+            "name": "Esmaltação pé",
+            "value": 90,
+            "type": "servico",
+            "method": "pix"
+          }
+        ],
+        "createdAt": "2025-12-04T21:44:06.505Z",
+        "clientName": "Cibele",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+      },
+      {
+        "id": "sl7L6e48KfAYSLgPRbiC",
+        "items": [
+          {
+            "type": "servico",
+            "value": 50,
+            "name": "Designer sobrancelha",
+            "method": "pix"
+          }
+        ],
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "clientName": "Eliane",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "dateTs": "2025-12-16T03:00:00.000Z",
+        "createdAt": "2025-12-16T18:53:21.854Z",
+        "date": "2025-12-16",
+        "obs": "",
+        "total": 50,
+        "professionalName": "Gabi"
+      },
+      {
+        "id": "tFaR9RPHKdEAQYp5eZtc",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "dateTs": "2025-12-12T03:00:00.000Z",
+        "items": [
+          {
+            "method": "pix",
+            "value": 400,
+            "name": "mechas",
+            "type": "servico"
+          },
+          {
+            "name": "produto mechas",
+            "type": "produto",
+            "method": "pix",
+            "value": 100
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "",
+        "clientName": "Ana coradas",
+        "createdAt": "2025-12-12T15:41:10.227Z",
+        "total": 500,
+        "date": "2025-12-12"
+      },
+      {
+        "id": "uK64r1iNyhQBjQRfERKp",
+        "items": [
+          {
+            "method": "pix",
+            "value": 150,
+            "type": "servico",
+            "name": "corte e tratamento"
+          }
+        ],
+        "clientName": "amanda dias",
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com",
+        "total": 150,
+        "obs": "",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "createdAt": "2025-12-17T21:30:42.492Z",
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "date": "2025-12-15"
+      },
+      {
+        "id": "uo89LhTTeVOOWD8hqQ2q",
+        "obs": "",
+        "dateTs": "2025-12-10T03:00:00.000Z",
+        "items": [
+          {
+            "method": "debito",
+            "type": "servico",
+            "value": 70,
+            "name": "Escova"
+          }
+        ],
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "total": 70,
+        "clientName": "Ani",
+        "date": "2025-12-10",
+        "createdAt": "2025-12-10T23:22:05.321Z",
+        "creatorEmail": "djmkbrasil@gmail.com",
+        "professionalName": "Fran"
+      },
+      {
+        "id": "v4dCOGNw6DJvZuw7TP31",
+        "obs": "30 sinal",
+        "total": 120,
+        "createdAt": "2025-12-19T14:28:11.868Z",
+        "date": "2025-12-19",
+        "items": [
+          {
+            "name": "Manutenção",
+            "method": "pix",
+            "type": "servico",
+            "value": 120
+          }
+        ],
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "clientName": "Pamela",
+        "professionalName": "Gabi",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "dateTs": "2025-12-19T03:00:00.000Z"
+      },
+      {
+        "id": "vYnlzDPQj7OSYjCYEpuP",
+        "items": [
+          {
+            "name": "Coloração",
+            "type": "servico",
+            "method": "dinheiro",
+            "value": 100
+          },
+          {
+            "value": 40,
+            "type": "produto",
+            "method": "dinheiro",
+            "name": "produto"
+          },
+          {
+            "value": 110,
+            "method": "pix",
+            "type": "servico",
+            "name": "corte"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "createdAt": "2025-12-11T19:09:58.402Z",
+        "dateTs": "2025-12-11T03:00:00.000Z",
+        "obs": "",
+        "total": 250,
+        "date": "2025-12-11",
+        "professionalName": "Fran",
+        "clientName": "Dona Leonor",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2"
+      },
+      {
+        "id": "w4ShLaihOgajhjp95tuc",
+        "dateTs": "2025-12-20T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "clientName": "Carol",
+        "updatedAt": "2025-12-21T00:26:11.700Z",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "items": [
+          {
+            "type": "servico",
+            "method": "pix",
+            "value": 120,
+            "name": "Manutenção"
+          }
+        ],
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "date": "2025-12-20",
+        "obs": "Pagou antecipado para minha conta pessoal\n120 vale",
+        "time": "12:00",
+        "createdAt": "2025-12-20T19:49:57.899Z",
+        "total": 120
+      },
+      {
+        "id": "wY1v7mBgEvtdiswWvCw5",
+        "createdAt": "2025-12-26T21:15:32.550Z",
+        "items": [
+          {
+            "type": "servico",
+            "name": "gloss e corte",
+            "method": "dinheiro",
+            "value": 185
+          },
+          {
+            "name": "produto gloss",
+            "method": "dinheiro",
+            "type": "produto",
+            "value": 40
+          }
+        ],
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "total": 225,
+        "obs": "",
+        "date": "2025-12-26",
+        "professionalName": "Fran",
+        "creatorEmail": "frankokott@gmail.com",
+        "clientName": "tania"
+      },
+      {
+        "id": "wgXk2XO6pNOo448LMP9B",
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "obs": "",
+        "createdAt": "2025-12-22T21:47:16.925Z",
+        "items": [
+          {
+            "method": "pix",
+            "value": 130,
+            "type": "servico",
+            "name": "Manutenção + decoração"
+          }
+        ],
+        "clientName": "Ny",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "date": "2025-12-22",
+        "professionalName": "Gabi",
+        "total": 130,
+        "creatorEmail": "gabrielastephane11@gmail.com"
+      },
+      {
+        "id": "xK0QZWiWrywoFvj61fUt",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "date": "2025-12-15",
+        "createdAt": "2025-12-15T19:33:40.016Z",
+        "updatedAt": "2025-12-16T20:33:22.211Z",
+        "obs": "180 Vale",
+        "professionalName": "Gabi",
+        "items": [
+          {
+            "value": 90,
+            "name": "Esmaltação mão",
+            "type": "servico",
+            "method": "pix"
+          },
+          {
+            "value": 90,
+            "method": "pix",
+            "type": "servico",
+            "name": "Esmaltação pé"
+          }
+        ],
+        "total": 180,
+        "dateTs": "2025-12-15T03:00:00.000Z",
+        "clientName": "Mari"
+      },
+      {
+        "id": "xsJxY4jx2s7qBCpffxh4",
+        "total": 300,
+        "dateTs": "2025-12-13T03:00:00.000Z",
+        "obs": "",
+        "creatorEmail": "frankokott@gmail.com",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-13T20:15:45.587Z",
+        "clientName": "mariana meloni",
+        "date": "2025-12-13",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "items": [
+          {
+            "method": "pix",
+            "name": "selagem",
+            "value": 270,
+            "type": "servico"
+          },
+          {
+            "type": "produto",
+            "method": "pix",
+            "name": "produto selagem",
+            "value": 30
+          }
+        ]
+      },
+      {
+        "id": "y3kzSPwgUeotiyulxq6z",
+        "creatorEmail": "frankokott@gmail.com",
+        "items": [
+          {
+            "value": 120,
+            "name": "corte",
+            "type": "servico",
+            "method": "pix"
+          }
+        ],
+        "professionalName": "Fran",
+        "total": 120,
+        "createdAt": "2025-12-22T18:55:13.586Z",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "dateTs": "2025-12-22T03:00:00.000Z",
+        "date": "2025-12-22",
+        "obs": "",
+        "clientName": "bruna"
+      },
+      {
+        "id": "y5klNVm9sfU4wm4FQNwN",
+        "clientName": "michelli",
+        "professionalName": "Fran",
+        "createdAt": "2025-12-23T19:49:58.584Z",
+        "obs": "",
+        "creatorEmail": "frankokott@gmail.com",
+        "items": [
+          {
+            "value": 220,
+            "type": "servico",
+            "name": "dois cortes",
+            "method": "debito"
+          }
+        ],
+        "dateTs": "2025-12-23T03:00:00.000Z",
+        "date": "2025-12-23",
+        "total": 220,
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2"
+      },
+      {
+        "id": "y9S9VFmTmI02keiEbIVz",
+        "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+        "dateTs": "2025-12-16T03:00:00.000Z",
+        "professionalName": "Gabi",
+        "clientName": "Sisi",
+        "total": 90,
+        "createdAt": "2025-12-16T18:53:00.241Z",
+        "creatorEmail": "gabrielastephane11@gmail.com",
+        "items": [
+          {
+            "method": "pix",
+            "name": "Esmaltação mão",
+            "value": 90,
+            "type": "servico"
+          }
+        ],
+        "obs": "",
+        "date": "2025-12-16"
+      },
+      {
+        "id": "yzu6GxruZCdXfUwnaZRi",
+        "date": "2025-12-04",
+        "dateTs": "2025-12-04T03:00:00.000Z",
+        "total": 200,
+        "items": [
+          {
+            "method": "pendente",
+            "type": "servico",
+            "value": 200,
+            "name": "Selagem térmica"
+          }
+        ],
+        "creatorEmail": "frankokott@gmail.com",
+        "obs": "Vale 200",
+        "professionalName": "Fran",
+        "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+        "clientName": "Nicolly",
+        "createdAt": "2025-12-04T14:00:52.169Z",
+        "updatedAt": "2025-12-04T17:29:19.677Z"
+      }
+    ],
+    "expenses": [
+      {
+        "id": "1RbUylI4eY1yqVB0MnWX",
+        "category": "pessoal",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "value": 2093,
+        "createdAt": "2025-12-21T00:38:16.613Z",
+        "desc": "Pagamento Fechamento - Fran",
+        "type": "out",
+        "date": "2025-12-21"
+      },
+      {
+        "id": "F70x8YzW4eDfiSseY8cu",
+        "type": "out",
+        "category": "insumos",
+        "value": 1085.6,
+        "date": "2025-12-10",
+        "createdAt": "2025-12-11T00:08:40.248Z",
+        "desc": "Pedido Afrotide"
+      },
+      {
+        "id": "I0EbGIxQwXzcfc8aCMmO",
+        "source": "fechamento_pdf",
+        "type": "out",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "date": "2025-12-06",
+        "createdAt": "2025-12-06T23:24:13.530Z",
+        "category": "pessoal",
+        "desc": "Pagamento - Cibele",
+        "cat": "pessoal",
+        "value": 119
+      },
+      {
+        "id": "M3Y6z2gSpKtiPi2qTxki",
+        "desc": "Pagamento Colaborador(a) - Cibele",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "value": 112,
+        "type": "saida",
+        "source": "fechamento_pdf",
+        "date": "2025-12-14",
+        "category": "pessoal",
+        "createdAt": "2025-12-14T00:03:36.581Z"
+      },
+      {
+        "id": "PSHJbt6yuNAWp8xwYvlb",
+        "desc": "Pagamento Colaborador(a) - Gabi",
+        "category": "pessoal",
+        "date": "2025-12-14",
+        "source": "fechamento_pdf",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "createdAt": "2025-12-14T00:16:38.111Z",
+        "value": 994.5,
+        "type": "saida"
+      },
+      {
+        "id": "YMWn5wiFQ7reWSQlZkBM",
+        "desc": "Jantar de confraternização",
+        "category": "outros",
+        "date": "2025-12-09",
+        "value": 782.6,
+        "type": "out",
+        "createdAt": "2025-12-09T16:15:22.048Z"
+      },
+      {
+        "id": "bmye8VJ0oG4OW9jISa6n",
+        "value": 108.5,
+        "type": "out",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "date": "2025-12-21",
+        "desc": "Pagamento Fechamento - lais",
+        "category": "pessoal",
+        "createdAt": "2025-12-21T00:39:34.762Z"
+      },
+      {
+        "id": "eBIAlQNXVmpfJyNkgLhQ",
+        "category": "pessoal",
+        "date": "2025-12-21",
+        "desc": "Pagamento Fechamento - Gabi",
+        "type": "out",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "createdAt": "2025-12-21T00:31:31.048Z",
+        "value": 863.0070000000001
+      },
+      {
+        "id": "eTjJMESXwbzY6Qtcf0Bk",
+        "type": "out",
+        "value": 300,
+        "category": "insumos",
+        "createdAt": "2025-12-11T00:08:59.953Z",
+        "date": "2025-12-10",
+        "desc": "Pedido Olenka"
+      },
+      {
+        "id": "mKSjiJqJJDprojonMI4A",
+        "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+        "createdAt": "2025-12-21T00:35:44.851Z",
+        "category": "pessoal",
+        "type": "out",
+        "desc": "Pagamento Fechamento - Cibele",
+        "value": 336,
+        "date": "2025-12-21"
+      },
+      {
+        "id": "pvANZ5ryr8MkSEZs82bA",
+        "createdAt": "2025-12-06T22:40:26.825Z",
+        "value": 720.4,
+        "type": "out",
+        "category": "pessoal",
+        "desc": "Pagamento Gabi",
+        "date": "2025-12-06"
+      },
+      {
+        "id": "v1KEZFEb0R4AKKmpmCxU",
+        "date": "2025-12-21",
+        "desc": "Ágata",
+        "type": "out",
+        "category": "pessoal",
+        "createdAt": "2025-12-21T00:41:54.951Z",
+        "value": 400
+      }
+    ],
+    "estoque": [
+      {
+        "id": "V5Edk4lQmggPCXRpA0aN",
+        "min": 0,
+        "name": "Shampoo Afrodite",
+        "createdAt": "2025-12-02T17:55:36.034Z",
+        "category": "venda",
+        "qty": 5
+      }
+    ],
+    "fechamentosSemanais": [
+      {
+        "id": "0KpgQmY2UcLr60XfIG7W",
+        "collabs": {
+          "Fran": {
+            "total": 120,
+            "advances": 0,
+            "adminNote": "",
+            "obsList": [],
+            "name": "Fran",
+            "items": [
+              {
+                "v": 120,
+                "c": "Andressa",
+                "m": "pix",
+                "s": "Selagem"
+              }
+            ]
+          },
+          "Gabi": {
+            "adminNote": "",
+            "name": "Gabi",
+            "items": [
+              {
+                "v": 50,
+                "c": "Fran",
+                "m": "pix",
+                "s": "Designer sobrancelha"
+              },
+              {
+                "s": "Buço",
+                "c": "Fran",
+                "v": 15,
+                "m": "pix"
+              },
+              {
+                "v": 120,
+                "m": "pix",
+                "s": "Manutenção",
+                "c": "Angélica"
+              },
+              {
+                "s": "Reparo de unha",
+                "m": "pix",
+                "v": 17,
+                "c": "Angélica"
+              },
+              {
+                "s": "Manutenção",
+                "c": "Ny",
+                "v": 120,
+                "m": "pix"
+              },
+              {
+                "c": "Rita",
+                "m": "credito_2x",
+                "s": "Designer sobrancelha",
+                "v": 50
+              },
+              {
+                "s": "Esmaltação Pé",
+                "c": "Rita",
+                "m": "credito_2x",
+                "v": 90
+              },
+              {
+                "c": "Rita",
+                "m": "credito_2x",
+                "v": 170,
+                "s": "Alongamento fibra"
+              },
+              {
+                "s": "Manutenção",
+                "v": 120,
+                "c": "Pamela",
+                "m": "pix"
+              }
+            ],
+            "total": 752,
+            "obsList": [
+              "02/12 (Pamela): -50,00 sinal"
+            ],
+            "advances": 50
+          }
+        },
+        "monthYear": "2025-11",
+        "net": 324.891,
+        "products": [
+          {
+            "c": "Andressa",
+            "s": "Fran",
+            "p": "Produto",
+            "v": 30
+          }
+        ],
+        "savedAt": "2025-12-02T18:23:00.046Z",
+        "gross": 902,
+        "end": "2025-12-02",
+        "start": "2025-11-30",
+        "fees": 16.709,
+        "paidToStaff": 560.4
+      },
+      {
+        "id": "2025-12-06_sem",
+        "paidToStaff": 1792,
+        "fees": 73.401,
+        "end": "2025-12-10",
+        "net": 1943.599,
+        "updatedAt": "2025-12-10T23:32:06.326Z",
+        "start": "2025-12-07",
+        "collabs": {
+          "Fran": {
+            "obsList": [
+              "09/12 (Mari): Vale 160"
+            ],
+            "adminNote": "",
+            "advances": 160,
+            "name": "Fran",
+            "total": 2350,
+            "items": [
+              {
+                "m": "pix",
+                "s": "Selagem",
+                "c": "Eliane",
+                "v": 170
+              },
+              {
+                "c": "Fernanda",
+                "m": "credito_3x",
+                "s": "Mechas",
+                "v": 460
+              },
+              {
+                "m": "pix",
+                "s": "Selagem",
+                "c": "Cibeli",
+                "v": 130
+              },
+              {
+                "m": "credito_3x",
+                "s": "Selagem",
+                "v": 370,
+                "c": "Marcia"
+              },
+              {
+                "s": "Selagem",
+                "v": 130,
+                "m": "pix",
+                "c": "Mari"
+              },
+              {
+                "v": 300,
+                "c": "Fran",
+                "m": "pix",
+                "s": "Mechas"
+              },
+              {
+                "s": "Corte",
+                "c": "Fran",
+                "m": "dinheiro",
+                "v": 100
+              },
+              {
+                "m": "credito_2x",
+                "s": "Coloração",
+                "c": "Selma",
+                "v": 250
+              },
+              {
+                "s": "Selagem",
+                "m": "pix",
+                "c": "Sueli",
+                "v": 120
+              },
+              {
+                "s": "Selagem",
+                "v": 250,
+                "c": "Cristina",
+                "m": "pix"
+              },
+              {
+                "c": "Ani",
+                "v": 70,
+                "s": "Escova",
+                "m": "debito"
+              }
+            ]
+          },
+          "Gabi": {
+            "obsList": [
+              "09/12 (Cleia): 70,00 vale \n50,00 Pix"
+            ],
+            "advances": 50,
+            "items": [
+              {
+                "v": 120,
+                "m": "pix",
+                "c": "Cleia",
+                "s": "Manutenção"
+              },
+              {
+                "m": "pix",
+                "c": "Viviane",
+                "v": 120,
+                "s": "Manutenção"
+              },
+              {
+                "s": "Decoração",
+                "v": 10,
+                "m": "pix",
+                "c": "Viviane"
+              },
+              {
+                "v": 10,
+                "m": "pix",
+                "s": "Reparo",
+                "c": "Soeli"
+              },
+              {
+                "m": "pix",
+                "s": "Esmaltação",
+                "c": "Soeli",
+                "v": 90
+              },
+              {
+                "c": "Soeli",
+                "m": "pix",
+                "s": "Decoração",
+                "v": 20
+              },
+              {
+                "c": "Viviane",
+                "s": "Cliente me mandou de mimo de natal",
+                "m": "pix",
+                "v": 20
+              },
+              {
+                "m": "pix",
+                "s": "Decoração",
+                "v": 120,
+                "c": "Aline"
+              }
+            ],
+            "total": 510,
+            "adminNote": "",
+            "name": "Gabi"
+          }
+        },
+        "products": [
+          {
+            "s": "Fran",
+            "p": "Produto selagem",
+            "v": 30,
+            "c": "Eliane"
+          },
+          {
+            "s": "Fran",
+            "c": "Fernanda",
+            "p": "Produto mechas",
+            "v": 100
+          },
+          {
+            "p": "Produto",
+            "c": "Cibeli",
+            "v": 30,
+            "s": "Fran"
+          },
+          {
+            "s": "Fran",
+            "p": "Produto",
+            "c": "Marcia",
+            "v": 30
+          },
+          {
+            "p": "Produto Olenka",
+            "s": "Fran",
+            "v": 129,
+            "c": "Camila"
+          },
+          {
+            "v": 30,
+            "p": "Produto",
+            "c": "Mari",
+            "s": "Fran"
+          },
+          {
+            "c": "Fran",
+            "s": "Fran",
+            "p": "Produto",
+            "v": 100
+          },
+          {
+            "c": "Fran",
+            "p": "Afrodite",
+            "v": 230,
+            "s": "Fran"
+          },
+          {
+            "v": 100,
+            "p": "Produto",
+            "s": "Fran",
+            "c": "Selma"
+          },
+          {
+            "p": "Produto",
+            "s": "Fran",
+            "v": 30,
+            "c": "Sueli"
+          },
+          {
+            "c": "Cristina",
+            "p": "Produto",
+            "s": "Fran",
+            "v": 50
+          },
+          {
+            "c": "Cristina",
+            "v": 90,
+            "p": "Afrodite",
+            "s": "Fran"
+          }
+        ],
+        "gross": 3809
+      },
+      {
+        "id": "2025-12-14_sem",
+        "net": 3292.313,
+        "paidToStaff": 3669.5,
+        "gross": 7004,
+        "name": "Fechamento_2025-12-08_a_2025-12-14",
+        "collabs": {
+          "Fran": {
+            "items": [
+              {
+                "c": "Eliane",
+                "v": 170,
+                "s": "Selagem",
+                "m": "pix"
+              },
+              {
+                "c": "Fernanda",
+                "s": "Mechas",
+                "m": "credito_3x",
+                "v": 460
+              },
+              {
+                "v": 130,
+                "m": "pix",
+                "c": "Cibeli",
+                "s": "Selagem"
+              },
+              {
+                "m": "credito_3x",
+                "v": 370,
+                "c": "Marcia",
+                "s": "Selagem"
+              },
+              {
+                "s": "Selagem",
+                "c": "Mari",
+                "m": "pix",
+                "v": 130
+              },
+              {
+                "m": "pix",
+                "s": "Mechas",
+                "v": 300,
+                "c": "Fran"
+              },
+              {
+                "m": "dinheiro",
+                "v": 100,
+                "s": "Corte",
+                "c": "Fran"
+              },
+              {
+                "v": 250,
+                "c": "Selma",
+                "s": "Coloração",
+                "m": "credito_2x"
+              },
+              {
+                "m": "pix",
+                "v": 120,
+                "s": "Selagem",
+                "c": "Sueli"
+              },
+              {
+                "v": 250,
+                "s": "Selagem",
+                "c": "Cristina",
+                "m": "pix"
+              },
+              {
+                "c": "Ani",
+                "s": "Escova",
+                "m": "debito",
+                "v": 70
+              },
+              {
+                "c": "Carol (Gleice)",
+                "m": "pix",
+                "s": "Corte",
+                "v": 110
+              },
+              {
+                "m": "dinheiro",
+                "v": 100,
+                "s": "Coloração",
+                "c": "Dona Leonor"
+              },
+              {
+                "s": "corte",
+                "m": "pix",
+                "c": "Dona Leonor",
+                "v": 110
+              },
+              {
+                "v": 400,
+                "c": "Ana coradas",
+                "s": "mechas",
+                "m": "pix"
+              },
+              {
+                "v": 150,
+                "s": "tratamento escova",
+                "c": "Jessica",
+                "m": "pix"
+              },
+              {
+                "v": 400,
+                "m": "debito",
+                "s": "mechas",
+                "c": "Sueli Schultz"
+              },
+              {
+                "s": "selagem",
+                "v": 270,
+                "c": "mariana meloni",
+                "m": "pix"
+              }
+            ],
+            "total": 3890,
+            "fichas": [
+              {
+                "id": "WKY5dImvRvMPUl2kcuzi",
+                "obs": "",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "total": 200,
+                "date": "2025-12-09",
+                "clientName": "Eliane",
+                "professionalName": "Fran",
+                "creatorEmail": "frankokott@gmail.com",
+                "items": [
+                  {
+                    "name": "Selagem",
+                    "value": 170,
+                    "type": "servico",
+                    "method": "pix"
+                  },
+                  {
+                    "value": 30,
+                    "name": "Produto selagem",
+                    "method": "credito_1x",
+                    "type": "produto"
+                  }
+                ],
+                "createdAt": "2025-12-09T13:57:35.528Z"
+              },
+              {
+                "id": "bufLzszLAYUaiqlnFBEc",
+                "date": "2025-12-09",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "total": 560,
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 460,
+                    "name": "Mechas",
+                    "method": "credito_3x"
+                  },
+                  {
+                    "method": "pix",
+                    "name": "Produto mechas",
+                    "type": "produto",
+                    "value": 100
+                  }
+                ],
+                "professionalName": "Fran",
+                "obs": "",
+                "createdAt": "2025-12-09T13:58:15.151Z",
+                "creatorEmail": "frankokott@gmail.com",
+                "clientName": "Fernanda"
+              },
+              {
+                "createdAt": "2025-12-10T23:27:23.892Z",
+                "id": "fs1itdAqO2HtJFiscxcM",
+                "clientName": "Cibeli",
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "professionalName": "Fran",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 130,
+                    "name": "Selagem",
+                    "method": "pix"
+                  },
+                  {
+                    "name": "Produto",
+                    "value": 30,
+                    "method": "pix",
+                    "type": "produto"
+                  }
+                ],
+                "date": "2025-12-09",
+                "total": 160,
+                "obs": ""
+              },
+              {
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 370,
+                    "method": "credito_3x",
+                    "name": "Selagem"
+                  },
+                  {
+                    "name": "Produto",
+                    "method": "credito_3x",
+                    "value": 30,
+                    "type": "produto"
+                  }
+                ],
+                "id": "n08D8VjjPZygQzvzBeJl",
+                "date": "2025-12-09",
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "obs": "",
+                "createdAt": "2025-12-10T23:31:02.048Z",
+                "total": 400,
+                "clientName": "Marcia",
+                "professionalName": "Fran"
+              },
+              {
+                "clientName": "Camila",
+                "date": "2025-12-09",
+                "obs": "",
+                "professionalName": "Fran",
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "items": [
+                  {
+                    "value": 129,
+                    "type": "produto",
+                    "name": "Produto Olenka",
+                    "method": "pix"
+                  }
+                ],
+                "createdAt": "2025-12-10T23:27:48.399Z",
+                "id": "pcBzSnn5b6QBzJIckSCg",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "total": 129
+              },
+              {
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "professionalName": "Fran",
+                "id": "sC4X3j7ZR67WbIyzsA8P",
+                "items": [
+                  {
+                    "value": 130,
+                    "name": "Selagem",
+                    "type": "servico",
+                    "method": "pix"
+                  },
+                  {
+                    "value": 30,
+                    "name": "Produto",
+                    "method": "pix",
+                    "type": "produto"
+                  }
+                ],
+                "obs": "Vale 160",
+                "date": "2025-12-09",
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "createdAt": "2025-12-10T23:28:20.118Z",
+                "clientName": "Mari",
+                "total": 160
+              },
+              {
+                "items": [
+                  {
+                    "name": "Mechas",
+                    "value": 300,
+                    "method": "pix",
+                    "type": "servico"
+                  },
+                  {
+                    "method": "dinheiro",
+                    "value": 100,
+                    "type": "produto",
+                    "name": "Produto"
+                  },
+                  {
+                    "type": "produto",
+                    "value": 230,
+                    "name": "Afrodite",
+                    "method": "dinheiro"
+                  },
+                  {
+                    "method": "dinheiro",
+                    "name": "Corte",
+                    "type": "servico",
+                    "value": 100
+                  }
+                ],
+                "createdAt": "2025-12-10T23:26:00.718Z",
+                "clientName": "Fran",
+                "total": 730,
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "id": "E9PgXeBqazOhl4p5GaDF",
+                "date": "2025-12-10",
+                "professionalName": "Fran",
+                "obs": ""
+              },
+              {
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "professionalName": "Fran",
+                "id": "Jeguf8Z9aKeZeGk2vw4I",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "date": "2025-12-10",
+                "obs": "",
+                "createdAt": "2025-12-10T23:23:51.775Z",
+                "total": 350,
+                "clientName": "Selma",
+                "items": [
+                  {
+                    "name": "Coloração",
+                    "type": "servico",
+                    "method": "credito_2x",
+                    "value": 250
+                  },
+                  {
+                    "name": "Produto",
+                    "value": 100,
+                    "method": "credito_2x",
+                    "type": "produto"
+                  }
+                ]
+              },
+              {
+                "professionalName": "Fran",
+                "id": "LfdLJzwryOiljFoIkr9r",
+                "createdAt": "2025-12-10T23:22:34.050Z",
+                "obs": "",
+                "total": 150,
+                "items": [
+                  {
+                    "type": "servico",
+                    "method": "pix",
+                    "value": 120,
+                    "name": "Selagem"
+                  },
+                  {
+                    "method": "pix",
+                    "type": "produto",
+                    "name": "Produto",
+                    "value": 30
+                  }
+                ],
+                "clientName": "Sueli",
+                "date": "2025-12-10",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "creatorEmail": "djmkbrasil@gmail.com"
+              },
+              {
+                "clientName": "Cristina",
+                "date": "2025-12-10",
+                "id": "YkrgKvBmZfyIROo4Ta6N",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "items": [
+                  {
+                    "method": "pix",
+                    "value": 250,
+                    "type": "servico",
+                    "name": "Selagem"
+                  },
+                  {
+                    "value": 50,
+                    "name": "Produto",
+                    "method": "pix",
+                    "type": "produto"
+                  },
+                  {
+                    "type": "produto",
+                    "name": "Afrodite",
+                    "method": "pix",
+                    "value": 90
+                  }
+                ],
+                "obs": "",
+                "createdAt": "2025-12-10T23:21:45.777Z",
+                "professionalName": "Fran",
+                "total": 390
+              },
+              {
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "clientName": "Ani",
+                "createdAt": "2025-12-10T23:22:05.321Z",
+                "items": [
+                  {
+                    "name": "Escova",
+                    "method": "debito",
+                    "value": 70,
+                    "type": "servico"
+                  }
+                ],
+                "professionalName": "Fran",
+                "id": "uo89LhTTeVOOWD8hqQ2q",
+                "obs": "",
+                "total": 70,
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "date": "2025-12-10"
+              },
+              {
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "total": 110,
+                "createdAt": "2025-12-11T17:42:12.874Z",
+                "id": "iekBETmpavLm01JaH9ir",
+                "items": [
+                  {
+                    "name": "Corte",
+                    "type": "servico",
+                    "value": 110,
+                    "method": "pix"
+                  }
+                ],
+                "date": "2025-12-11",
+                "creatorEmail": "frankokott@gmail.com",
+                "professionalName": "Fran",
+                "clientName": "Carol (Gleice)",
+                "obs": ""
+              },
+              {
+                "professionalName": "Fran",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "obs": "",
+                "createdAt": "2025-12-11T19:09:58.402Z",
+                "total": 250,
+                "creatorEmail": "frankokott@gmail.com",
+                "items": [
+                  {
+                    "name": "Coloração",
+                    "type": "servico",
+                    "value": 100,
+                    "method": "dinheiro"
+                  },
+                  {
+                    "method": "dinheiro",
+                    "value": 40,
+                    "name": "produto",
+                    "type": "produto"
+                  },
+                  {
+                    "value": 110,
+                    "method": "pix",
+                    "name": "corte",
+                    "type": "servico"
+                  }
+                ],
+                "date": "2025-12-11",
+                "id": "vYnlzDPQj7OSYjCYEpuP",
+                "clientName": "Dona Leonor"
+              },
+              {
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 400,
+                    "method": "pix",
+                    "name": "mechas"
+                  },
+                  {
+                    "value": 100,
+                    "method": "pix",
+                    "type": "produto",
+                    "name": "produto mechas"
+                  }
+                ],
+                "professionalName": "Fran",
+                "obs": "",
+                "creatorEmail": "frankokott@gmail.com",
+                "total": 500,
+                "clientName": "Ana coradas",
+                "id": "tFaR9RPHKdEAQYp5eZtc",
+                "date": "2025-12-12",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "createdAt": "2025-12-12T15:41:10.227Z"
+              },
+              {
+                "items": [
+                  {
+                    "value": 150,
+                    "name": "tratamento escova",
+                    "type": "servico",
+                    "method": "pix"
+                  }
+                ],
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "date": "2025-12-13",
+                "creatorEmail": "frankokott@gmail.com",
+                "obs": "",
+                "clientName": "Jessica",
+                "id": "AEqAmSZ4ajuxoCGh8H0n",
+                "createdAt": "2025-12-13T13:48:45.013Z",
+                "professionalName": "Fran",
+                "total": 150
+              },
+              {
+                "id": "niO7delCqS0ACDcMlotk",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "professionalName": "Fran",
+                "clientName": "Sueli Schultz",
+                "items": [
+                  {
+                    "method": "debito",
+                    "name": "mechas",
+                    "type": "servico",
+                    "value": 400
+                  },
+                  {
+                    "method": "pix",
+                    "type": "produto",
+                    "name": "produto mechas",
+                    "value": 100
+                  }
+                ],
+                "date": "2025-12-13",
+                "obs": "",
+                "createdAt": "2025-12-13T13:47:45.363Z",
+                "total": 500,
+                "creatorEmail": "frankokott@gmail.com"
+              },
+              {
+                "obs": "",
+                "items": [
+                  {
+                    "type": "servico",
+                    "name": "selagem",
+                    "method": "pix",
+                    "value": 270
+                  },
+                  {
+                    "value": 30,
+                    "method": "pix",
+                    "type": "produto",
+                    "name": "produto selagem"
+                  }
+                ],
+                "createdAt": "2025-12-13T20:15:45.587Z",
+                "total": 300,
+                "professionalName": "Fran",
+                "id": "xsJxY4jx2s7qBCpffxh4",
+                "creatorEmail": "frankokott@gmail.com",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "date": "2025-12-13",
+                "clientName": "mariana meloni"
+              }
+            ],
+            "obsList": [
+              "09/12 (Mari): Vale 160"
+            ],
+            "advanceDetails": [
+              {
+                "obs": "Vale 160",
+                "clientName": "Mari",
+                "value": 160,
+                "date": "2025-12-09"
+              }
+            ],
+            "advances": 160,
+            "name": "Fran"
+          },
+          "Cibele": {
+            "items": [
+              {
+                "m": "credito_1x",
+                "s": "Aplicação de cílios volume brasileiro",
+                "v": 160,
+                "c": "Carol"
+              }
+            ],
+            "advanceDetails": [],
+            "advances": 0,
+            "name": "Cibele",
+            "total": 160,
+            "fichas": [
+              {
+                "id": "BdptPcAJWXUBjZYYzZ4r",
+                "createdAt": "2025-12-12T21:35:41.175Z",
+                "creatorEmail": "cibemarchi@gmail.com",
+                "professionalName": "Cibele",
+                "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1",
+                "obs": "",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 160,
+                    "name": "Aplicação de cílios volume brasileiro",
+                    "method": "credito_1x"
+                  }
+                ],
+                "date": "2025-12-12",
+                "total": 160,
+                "clientName": "Carol"
+              }
+            ],
+            "obsList": []
+          },
+          "Gabi": {
+            "obsList": [
+              "09/12 (Cleia): 70,00 vale \n50,00 Pix",
+              "10/12 (Caixinha): 20 vale",
+              "11/12 (Jucilene Coradasse): 50,00 sinal",
+              "11/12 (Luzia): - 50,00 sinal",
+              "12/12 (Leiriane): -50,00 sinal"
+            ],
+            "items": [
+              {
+                "s": "Manutenção",
+                "v": 120,
+                "m": "pix",
+                "c": "Cleia"
+              },
+              {
+                "v": 120,
+                "m": "pix",
+                "c": "Viviane",
+                "s": "Manutenção"
+              },
+              {
+                "v": 10,
+                "m": "pix",
+                "c": "Viviane",
+                "s": "Decoração"
+              },
+              {
+                "v": 10,
+                "s": "Reparo",
+                "m": "pix",
+                "c": "Soeli"
+              },
+              {
+                "s": "Esmaltação",
+                "m": "pix",
+                "c": "Soeli",
+                "v": 90
+              },
+              {
+                "m": "pix",
+                "s": "Decoração",
+                "c": "Soeli",
+                "v": 20
+              },
+              {
+                "m": "pix",
+                "s": "Caixa",
+                "c": "Caixinha",
+                "v": 20
+              },
+              {
+                "s": "Cliente me mandou de mimo de natal",
+                "v": 20,
+                "m": "pix",
+                "c": "Viviane"
+              },
+              {
+                "m": "pix",
+                "c": "Aline",
+                "v": 120,
+                "s": "Decoração"
+              },
+              {
+                "v": 140,
+                "c": "Jucilene Coradasse",
+                "s": "Brow lamination",
+                "m": "pix"
+              },
+              {
+                "m": "pix",
+                "s": "Tintura",
+                "c": "Jucilene Coradasse",
+                "v": 20
+              },
+              {
+                "m": "dinheiro",
+                "v": 50,
+                "c": "Cliente Fran",
+                "s": "Sobrancelha"
+              },
+              {
+                "c": "Cliente Fran",
+                "v": 15,
+                "s": "Buço",
+                "m": "dinheiro"
+              },
+              {
+                "m": "pix",
+                "c": "Cintia Cavalli",
+                "v": 90,
+                "s": "Esmaltação mão"
+              },
+              {
+                "c": "Cintia Cavalli",
+                "v": 90,
+                "m": "pix",
+                "s": "Esmaltação pé"
+              },
+              {
+                "v": 120,
+                "c": "Luzia",
+                "m": "debito",
+                "s": "Manutenção"
+              },
+              {
+                "v": 120,
+                "m": "pix",
+                "s": "Manutenção",
+                "c": "Fran kokott"
+              },
+              {
+                "v": 20,
+                "m": "pix",
+                "s": "Reparo",
+                "c": "Fran kokott"
+              },
+              {
+                "v": 120,
+                "s": "Manutenção",
+                "m": "pix",
+                "c": "Thais Barciki"
+              },
+              {
+                "s": "Banho de gel",
+                "c": "Leiriane",
+                "m": "dinheiro",
+                "v": 150
+              },
+              {
+                "c": "Marcelli Kokot",
+                "v": 90,
+                "m": "pix",
+                "s": "Esmaltação mão"
+              },
+              {
+                "m": "pix",
+                "s": "Aplicação",
+                "c": "Brun",
+                "v": 170
+              },
+              {
+                "s": "Decoração",
+                "m": "pix",
+                "c": "Brun",
+                "v": 10
+              }
+            ],
+            "fichas": [
+              {
+                "total": 120,
+                "createdAt": "2025-12-09T13:41:07.143Z",
+                "clientName": "Cleia",
+                "obs": "70,00 vale \n50,00 Pix",
+                "id": "JFvcwf5g1lvRExyksxDo",
+                "items": [
+                  {
+                    "type": "servico",
+                    "method": "pix",
+                    "name": "Manutenção",
+                    "value": 120
+                  }
+                ],
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "date": "2025-12-09",
+                "professionalName": "Gabi"
+              },
+              {
+                "id": "7t11513nDcakgsEs3hfH",
+                "total": 130,
+                "obs": "",
+                "items": [
+                  {
+                    "method": "pix",
+                    "name": "Manutenção",
+                    "value": 120,
+                    "type": "servico"
+                  },
+                  {
+                    "method": "pix",
+                    "name": "Decoração",
+                    "type": "servico",
+                    "value": 10
+                  }
+                ],
+                "createdAt": "2025-12-10T22:52:39.123Z",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "date": "2025-12-10",
+                "clientName": "Viviane",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "professionalName": "Gabi"
+              },
+              {
+                "items": [
+                  {
+                    "name": "Reparo",
+                    "value": 10,
+                    "type": "servico",
+                    "method": "pix"
+                  },
+                  {
+                    "name": "Esmaltação",
+                    "method": "pix",
+                    "value": 90,
+                    "type": "servico"
+                  },
+                  {
+                    "type": "servico",
+                    "method": "pix",
+                    "name": "Decoração",
+                    "value": 20
+                  }
+                ],
+                "total": 120,
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "date": "2025-12-10",
+                "professionalName": "Gabi",
+                "obs": "",
+                "id": "8MuO5gtxXNbO9FC8IUnW",
+                "createdAt": "2025-12-10T20:26:43.721Z",
+                "clientName": "Soeli"
+              },
+              {
+                "obs": "20 vale",
+                "createdAt": "2025-12-10T23:34:38.224Z",
+                "clientName": "Caixinha",
+                "professionalName": "Gabi",
+                "total": 20,
+                "id": "CvfAoCTwHxjJs5RDMmly",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "items": [
+                  {
+                    "value": 20,
+                    "type": "servico",
+                    "name": "Caixa",
+                    "method": "pix"
+                  }
+                ],
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "date": "2025-12-10",
+                "updatedAt": "2025-12-10T23:35:08.861Z"
+              },
+              {
+                "total": 20,
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "createdAt": "2025-12-10T22:56:31.049Z",
+                "id": "DeDwywWfOV2eKrfvmbwu",
+                "clientName": "Viviane",
+                "obs": "",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 20,
+                    "method": "pix",
+                    "name": "Cliente me mandou de mimo de natal"
+                  }
+                ],
+                "date": "2025-12-10",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "professionalName": "Gabi"
+              },
+              {
+                "id": "aTGgd7PlPXcUF7x3TdXa",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "professionalName": "Gabi",
+                "createdAt": "2025-12-10T20:27:06.998Z",
+                "date": "2025-12-10",
+                "total": 120,
+                "items": [
+                  {
+                    "value": 120,
+                    "name": "Decoração",
+                    "method": "pix",
+                    "type": "servico"
+                  }
+                ],
+                "obs": "",
+                "clientName": "Aline",
+                "creatorEmail": "gabrielastephane11@gmail.com"
+              },
+              {
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "id": "0dbpi3RikAME8w4FruOg",
+                "professionalName": "Gabi",
+                "total": 160,
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "items": [
+                  {
+                    "name": "Brow lamination",
+                    "type": "servico",
+                    "method": "pix",
+                    "value": 140
+                  },
+                  {
+                    "method": "pix",
+                    "name": "Tintura",
+                    "type": "servico",
+                    "value": 20
+                  }
+                ],
+                "obs": "50,00 sinal",
+                "date": "2025-12-11",
+                "clientName": "Jucilene Coradasse",
+                "createdAt": "2025-12-11T18:33:24.538Z"
+              },
+              {
+                "items": [
+                  {
+                    "method": "dinheiro",
+                    "name": "Sobrancelha",
+                    "value": 50,
+                    "type": "servico"
+                  },
+                  {
+                    "value": 15,
+                    "method": "dinheiro",
+                    "name": "Buço",
+                    "type": "servico"
+                  }
+                ],
+                "date": "2025-12-11",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "id": "5YN1hTw5wGrpSTlCTn1X",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "createdAt": "2025-12-12T00:45:27.914Z",
+                "total": 65,
+                "obs": "",
+                "clientName": "Cliente Fran",
+                "professionalName": "Gabi"
+              },
+              {
+                "clientName": "Cintia Cavalli",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "createdAt": "2025-12-12T00:44:34.066Z",
+                "total": 180,
+                "items": [
+                  {
+                    "name": "Esmaltação mão",
+                    "method": "pix",
+                    "type": "servico",
+                    "value": 90
+                  },
+                  {
+                    "type": "servico",
+                    "name": "Esmaltação pé",
+                    "method": "pix",
+                    "value": 90
+                  }
+                ],
+                "obs": "",
+                "id": "Bs4DtP7rs6zeunOdZlpJ",
+                "date": "2025-12-11",
+                "professionalName": "Gabi",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+              },
+              {
+                "date": "2025-12-11",
+                "professionalName": "Gabi",
+                "items": [
+                  {
+                    "name": "Manutenção",
+                    "method": "debito",
+                    "type": "servico",
+                    "value": 120
+                  }
+                ],
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "id": "VpgiFlYOlPcudylpdC67",
+                "clientName": "Luzia",
+                "createdAt": "2025-12-12T00:44:00.551Z",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "obs": "- 50,00 sinal",
+                "total": 120
+              },
+              {
+                "professionalName": "Gabi",
+                "obs": "",
+                "createdAt": "2025-12-12T23:51:16.928Z",
+                "date": "2025-12-12",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "total": 140,
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "clientName": "Fran kokott",
+                "id": "MmxB4mI6vTPO8lEvI98T",
+                "items": [
+                  {
+                    "value": 120,
+                    "name": "Manutenção",
+                    "method": "pix",
+                    "type": "servico"
+                  },
+                  {
+                    "method": "pix",
+                    "value": 20,
+                    "type": "servico",
+                    "name": "Reparo"
+                  }
+                ]
+              },
+              {
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "items": [
+                  {
+                    "type": "servico",
+                    "name": "Manutenção",
+                    "method": "pix",
+                    "value": 120
+                  }
+                ],
+                "obs": "",
+                "createdAt": "2025-12-12T23:52:35.005Z",
+                "total": 120,
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "professionalName": "Gabi",
+                "date": "2025-12-12",
+                "clientName": "Thais Barciki",
+                "id": "UW6wG9h6FECW8TW1an5T"
+              },
+              {
+                "id": "WtXdJTEWveDNkRHbMBQt",
+                "obs": "-50,00 sinal",
+                "date": "2025-12-12",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "items": [
+                  {
+                    "name": "Banho de gel",
+                    "value": 150,
+                    "type": "servico",
+                    "method": "dinheiro"
+                  }
+                ],
+                "createdAt": "2025-12-12T23:52:03.290Z",
+                "professionalName": "Gabi",
+                "total": 150,
+                "clientName": "Leiriane",
+                "creatorEmail": "gabrielastephane11@gmail.com"
+              },
+              {
+                "professionalName": "Gabi",
+                "total": 90,
+                "createdAt": "2025-12-12T14:58:51.819Z",
+                "date": "2025-12-12",
+                "items": [
+                  {
+                    "type": "servico",
+                    "name": "Esmaltação mão",
+                    "method": "pix",
+                    "value": 90
+                  }
+                ],
+                "clientName": "Marcelli Kokot",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "obs": "",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "id": "poP6ihy1Mg0PTYFNb4Rh"
+              },
+              {
+                "createdAt": "2025-12-13T19:43:37.389Z",
+                "items": [
+                  {
+                    "name": "Aplicação",
+                    "type": "servico",
+                    "value": 170,
+                    "method": "pix"
+                  },
+                  {
+                    "method": "pix",
+                    "name": "Decoração",
+                    "type": "servico",
+                    "value": 10
+                  }
+                ],
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "date": "2025-12-13",
+                "obs": "",
+                "professionalName": "Gabi",
+                "total": 180,
+                "id": "XnzdwDneb9zEMQXjMQkt",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "clientName": "Brun"
+              }
+            ],
+            "advanceDetails": [
+              {
+                "date": "2025-12-09",
+                "value": 50,
+                "obs": "70,00 vale \n50,00 Pix",
+                "clientName": "Cleia"
+              },
+              {
+                "clientName": "Caixinha",
+                "obs": "20 vale",
+                "value": 20,
+                "date": "2025-12-10"
+              },
+              {
+                "value": 50,
+                "date": "2025-12-11",
+                "clientName": "Jucilene Coradasse",
+                "obs": "50,00 sinal"
+              },
+              {
+                "obs": "- 50,00 sinal",
+                "clientName": "Luzia",
+                "date": "2025-12-11",
+                "value": 50
+              },
+              {
+                "date": "2025-12-12",
+                "value": 50,
+                "obs": "-50,00 sinal",
+                "clientName": "Leiriane"
+              }
+            ],
+            "advances": 220,
+            "name": "Gabi",
+            "total": 1735
+          }
+        },
+        "start": "2025-12-08",
+        "updatedAt": "2025-12-14T18:20:48.076Z",
+        "products": [
+          {
+            "v": 30,
+            "p": "Produto selagem",
+            "c": "Eliane",
+            "s": "Fran"
+          },
+          {
+            "p": "Produto mechas",
+            "s": "Fran",
+            "c": "Fernanda",
+            "v": 100
+          },
+          {
+            "v": 30,
+            "p": "Produto",
+            "c": "Cibeli",
+            "s": "Fran"
+          },
+          {
+            "p": "Produto",
+            "s": "Fran",
+            "v": 30,
+            "c": "Marcia"
+          },
+          {
+            "v": 129,
+            "p": "Produto Olenka",
+            "s": "Fran",
+            "c": "Camila"
+          },
+          {
+            "v": 30,
+            "s": "Fran",
+            "p": "Produto",
+            "c": "Mari"
+          },
+          {
+            "p": "Produto",
+            "v": 100,
+            "s": "Fran",
+            "c": "Fran"
+          },
+          {
+            "p": "Afrodite",
+            "v": 230,
+            "c": "Fran",
+            "s": "Fran"
+          },
+          {
+            "c": "Selma",
+            "s": "Fran",
+            "p": "Produto",
+            "v": 100
+          },
+          {
+            "v": 30,
+            "c": "Sueli",
+            "p": "Produto",
+            "s": "Fran"
+          },
+          {
+            "v": 50,
+            "c": "Cristina",
+            "p": "Produto",
+            "s": "Fran"
+          },
+          {
+            "v": 90,
+            "p": "Afrodite",
+            "c": "Cristina",
+            "s": "Fran"
+          },
+          {
+            "s": "Fran",
+            "p": "produto",
+            "v": 40,
+            "c": "Dona Leonor"
+          },
+          {
+            "s": "Fran",
+            "c": "Ana coradas",
+            "v": 100,
+            "p": "produto mechas"
+          },
+          {
+            "p": "produto mechas",
+            "c": "Sueli Schultz",
+            "s": "Fran",
+            "v": 100
+          },
+          {
+            "c": "mariana meloni",
+            "v": 30,
+            "s": "Fran",
+            "p": "produto selagem"
+          }
+        ],
+        "end": "2025-12-14",
+        "fees": 42.187000000000005
+      },
+      {
+        "id": "2025-12-20_sem",
+        "updatedAt": "2025-12-21T00:42:23.579Z",
+        "end": "2025-12-20",
+        "paidToStaff": 3400.507,
+        "products": [
+          {
+            "v": 60,
+            "p": "produto gloss",
+            "c": "elisa yamaguch",
+            "d": "2025-12-15",
+            "s": "Fran"
+          },
+          {
+            "c": "catia kokot",
+            "s": "Fran",
+            "d": "2025-12-15",
+            "v": 189,
+            "p": "afrodite"
+          },
+          {
+            "v": 100,
+            "s": "Fran",
+            "c": "Catia",
+            "d": "2025-12-15",
+            "p": "produto mechas"
+          },
+          {
+            "v": 100,
+            "p": "produto mechas",
+            "d": "2025-12-15",
+            "c": "Andreia Kokott",
+            "s": "Fran"
+          },
+          {
+            "c": "Eliane",
+            "p": "produto coloração",
+            "v": 50,
+            "d": "2025-12-15",
+            "s": "Fran"
+          },
+          {
+            "d": "2025-12-15",
+            "v": 30,
+            "c": "the",
+            "p": "produto selagem",
+            "s": "Fran"
+          },
+          {
+            "v": 30,
+            "p": "produto selagem",
+            "c": "Nivo",
+            "s": "Fran",
+            "d": "2025-12-15"
+          },
+          {
+            "d": "2025-12-15",
+            "v": 30,
+            "p": "produto selagem",
+            "s": "Fran",
+            "c": "valquiria dos santos"
+          },
+          {
+            "s": "Fran",
+            "v": 50,
+            "p": "produto coloração",
+            "c": "gabriela misga",
+            "d": "2025-12-15"
+          },
+          {
+            "v": 50,
+            "c": "julia misga",
+            "p": "produto coloracaoo",
+            "d": "2025-12-15",
+            "s": "Fran"
+          },
+          {
+            "v": 30,
+            "c": "carolaine souza",
+            "s": "Fran",
+            "p": "produto selagem",
+            "d": "2025-12-19"
+          },
+          {
+            "v": 30,
+            "c": "ana carolina coradassi",
+            "d": "2025-12-19",
+            "s": "Fran",
+            "p": "produto selagem"
+          }
+        ],
+        "collabs": {
+          "Cibele": {
+            "name": "Cibele",
+            "advanceDetails": [],
+            "total": 480,
+            "items": [
+              {
+                "v": 160,
+                "d": "2025-12-18",
+                "m": "dinheiro",
+                "s": "Aplicação de cílios volume brasileiro",
+                "c": "Selma"
+              },
+              {
+                "m": "pix",
+                "d": "2025-12-20",
+                "c": "Eluzemar",
+                "v": 160,
+                "s": "Aplicação cílios volume egípcio"
+              },
+              {
+                "m": "dinheiro",
+                "v": 160,
+                "c": "Ágata",
+                "s": "Aplicação cílios volume egípcio",
+                "d": "2025-12-20"
+              }
+            ],
+            "advances": 0,
+            "obsList": [
+              "18/12 (Selma): Cliente pagou 110,00 em dinheiro e 50,00 no pix para agendamento, transferi os 50,00 para o salão.",
+              "20/12 (Ágata): Pagou 150,00 em dinheiro e 10,00 no pix para o salão."
+            ],
+            "fichas": [
+              {
+                "creatorEmail": "cibemarchi@gmail.com",
+                "date": "2025-12-18",
+                "total": 160,
+                "id": "6eqtS7kW2SRTnXJDv0t8",
+                "items": [
+                  {
+                    "method": "dinheiro",
+                    "value": 160,
+                    "type": "servico",
+                    "name": "Aplicação de cílios volume brasileiro"
+                  }
+                ],
+                "clientName": "Selma",
+                "dateTs": "2025-12-18T03:00:00.000Z",
+                "professionalName": "Cibele",
+                "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1",
+                "createdAt": "2025-12-19T00:04:27.147Z",
+                "obs": "Cliente pagou 110,00 em dinheiro e 50,00 no pix para agendamento, transferi os 50,00 para o salão."
+              },
+              {
+                "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1",
+                "professionalName": "Cibele",
+                "date": "2025-12-20",
+                "id": "Zfs8wuRaDiupHOoNbvDZ",
+                "obs": "",
+                "total": 160,
+                "creatorEmail": "cibemarchi@gmail.com",
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "createdAt": "2025-12-20T16:13:21.051Z",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 160,
+                    "name": "Aplicação cílios volume egípcio",
+                    "method": "pix"
+                  }
+                ],
+                "clientName": "Eluzemar"
+              },
+              {
+                "professionalName": "Cibele",
+                "items": [
+                  {
+                    "method": "dinheiro",
+                    "value": 160,
+                    "name": "Aplicação cílios volume egípcio",
+                    "type": "servico"
+                  }
+                ],
+                "creatorEmail": "cibemarchi@gmail.com",
+                "obs": "Pagou 150,00 em dinheiro e 10,00 no pix para o salão.",
+                "date": "2025-12-20",
+                "clientName": "Ágata",
+                "createdAt": "2025-12-20T21:36:59.860Z",
+                "id": "efSHF0f5I1eOpdroy2Py",
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "total": 160,
+                "createdBy": "2h7xbX4H84V738e9Ih7HHmhLyVy1"
+              }
+            ]
+          },
+          "lais": {
+            "obsList": [],
+            "name": "lais",
+            "fichas": [
+              {
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "professionalName": "lais",
+                "obs": "",
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "creatorEmail": "frankokott@gmail.com",
+                "date": "2025-12-20",
+                "total": 35,
+                "items": [
+                  {
+                    "value": 35,
+                    "name": "pe",
+                    "method": "credito_1x",
+                    "type": "servico"
+                  }
+                ],
+                "clientName": "Adriana",
+                "id": "742worczksQiZBVPi57L",
+                "createdAt": "2025-12-20T22:51:31.542Z"
+              },
+              {
+                "total": 60,
+                "obs": "",
+                "id": "DXlptdT0r3qgDumZKmqu",
+                "date": "2025-12-20",
+                "creatorEmail": "frankokott@gmail.com",
+                "professionalName": "lais",
+                "createdAt": "2025-12-20T22:50:53.399Z",
+                "items": [
+                  {
+                    "method": "pix",
+                    "type": "servico",
+                    "name": "pe e mao",
+                    "value": 60
+                  }
+                ],
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "clientName": "Josiane"
+              },
+              {
+                "id": "iqw8Yp52TVBKa1oNo1Vr",
+                "obs": "",
+                "professionalName": "lais",
+                "creatorEmail": "frankokott@gmail.com",
+                "date": "2025-12-20",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "createdAt": "2025-12-20T22:51:13.759Z",
+                "items": [
+                  {
+                    "method": "pix",
+                    "type": "servico",
+                    "value": 60,
+                    "name": "pe e mao"
+                  }
+                ],
+                "total": 60,
+                "clientName": "mariana",
+                "dateTs": "2025-12-20T03:00:00.000Z"
+              }
+            ],
+            "total": 155,
+            "items": [
+              {
+                "s": "pe",
+                "d": "2025-12-20",
+                "m": "credito_1x",
+                "v": 35,
+                "c": "Adriana"
+              },
+              {
+                "v": 60,
+                "c": "Josiane",
+                "s": "pe e mao",
+                "d": "2025-12-20",
+                "m": "pix"
+              },
+              {
+                "m": "pix",
+                "c": "mariana",
+                "d": "2025-12-20",
+                "s": "pe e mao",
+                "v": 60
+              }
+            ],
+            "advances": 0,
+            "advanceDetails": []
+          },
+          "Gabi": {
+            "fichas": [
+              {
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "professionalName": "Gabi",
+                "total": 180,
+                "updatedAt": "2025-12-16T20:33:22.211Z",
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "items": [
+                  {
+                    "value": 90,
+                    "method": "pix",
+                    "type": "servico",
+                    "name": "Esmaltação mão"
+                  },
+                  {
+                    "name": "Esmaltação pé",
+                    "type": "servico",
+                    "value": 90,
+                    "method": "pix"
+                  }
+                ],
+                "obs": "180 Vale",
+                "id": "xK0QZWiWrywoFvj61fUt",
+                "createdAt": "2025-12-15T19:33:40.016Z",
+                "date": "2025-12-15",
+                "clientName": "Mari"
+              },
+              {
+                "creatorEmail": "djmkbrasil@gmail.com",
+                "total": 0.01,
+                "items": [
+                  {
+                    "type": "servico",
+                    "name": "Vale",
+                    "value": 0.01,
+                    "method": "pix"
+                  }
+                ],
+                "obs": "100 vale",
+                "clientName": "Vale",
+                "date": "2025-12-16",
+                "createdAt": "2025-12-16T20:37:47.342Z",
+                "createdBy": "EY24vuFEPVcpL9KirKAhmJIva5i1",
+                "dateTs": "2025-12-16T03:00:00.000Z",
+                "professionalName": "Gabi",
+                "id": "QYMc9u3u3s3h0TUj4RwB"
+              },
+              {
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "date": "2025-12-16",
+                "professionalName": "Gabi",
+                "total": 120,
+                "clientName": "Dayene",
+                "dateTs": "2025-12-16T03:00:00.000Z",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "items": [
+                  {
+                    "method": "pix",
+                    "name": "Manutenção",
+                    "type": "servico",
+                    "value": 120
+                  }
+                ],
+                "createdAt": "2025-12-17T17:06:58.273Z",
+                "obs": "34 sinal",
+                "id": "Unihj90UkcQBlXKPlV1K"
+              },
+              {
+                "items": [
+                  {
+                    "name": "Designer sobrancelha",
+                    "method": "pix",
+                    "type": "servico",
+                    "value": 50
+                  }
+                ],
+                "clientName": "Eliane",
+                "obs": "",
+                "id": "sl7L6e48KfAYSLgPRbiC",
+                "total": 50,
+                "createdAt": "2025-12-16T18:53:21.854Z",
+                "dateTs": "2025-12-16T03:00:00.000Z",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "date": "2025-12-16",
+                "professionalName": "Gabi",
+                "creatorEmail": "gabrielastephane11@gmail.com"
+              },
+              {
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "dateTs": "2025-12-16T03:00:00.000Z",
+                "clientName": "Sisi",
+                "id": "y9S9VFmTmI02keiEbIVz",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "obs": "",
+                "total": 90,
+                "createdAt": "2025-12-16T18:53:00.241Z",
+                "items": [
+                  {
+                    "name": "Esmaltação mão",
+                    "value": 90,
+                    "type": "servico",
+                    "method": "pix"
+                  }
+                ],
+                "professionalName": "Gabi",
+                "date": "2025-12-16"
+              },
+              {
+                "items": [
+                  {
+                    "method": "pix",
+                    "type": "servico",
+                    "value": 120,
+                    "name": "Manutenção"
+                  }
+                ],
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "date": "2025-12-18",
+                "id": "2Pp2IuB1M8uQkAERXDy5",
+                "obs": "",
+                "createdAt": "2025-12-19T01:11:34.854Z",
+                "professionalName": "Gabi",
+                "total": 120,
+                "dateTs": "2025-12-18T03:00:00.000Z",
+                "clientName": "Cibele"
+              },
+              {
+                "items": [
+                  {
+                    "method": "pix",
+                    "name": "Manutenção",
+                    "type": "servico",
+                    "value": 120
+                  }
+                ],
+                "createdAt": "2025-12-19T01:12:25.184Z",
+                "clientName": "Ilana",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "total": 120,
+                "professionalName": "Gabi",
+                "dateTs": "2025-12-18T03:00:00.000Z",
+                "id": "5csZKDC0CIYk1aEsI19c",
+                "date": "2025-12-18",
+                "obs": "50 sinal",
+                "creatorEmail": "gabrielastephane11@gmail.com"
+              },
+              {
+                "dateTs": "2025-12-18T03:00:00.000Z",
+                "date": "2025-12-18",
+                "items": [
+                  {
+                    "type": "servico",
+                    "method": "pix",
+                    "name": "Manutenção",
+                    "value": 120
+                  }
+                ],
+                "createdAt": "2025-12-19T01:12:03.943Z",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "total": 120,
+                "professionalName": "Gabi",
+                "id": "GRhIPHsZDVnvyQ2jYnbB",
+                "clientName": "Elaine",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "obs": "50 sinal"
+              },
+              {
+                "obs": "50 sinal",
+                "date": "2025-12-18",
+                "createdAt": "2025-12-18T14:44:11.111Z",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "id": "SLlqFtjySt0FzYCbbubQ",
+                "professionalName": "Gabi",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "dateTs": "2025-12-18T03:00:00.000Z",
+                "total": 120,
+                "clientName": "Heloisa",
+                "items": [
+                  {
+                    "value": 120,
+                    "method": "pix",
+                    "name": "Manutenção",
+                    "type": "servico"
+                  }
+                ]
+              },
+              {
+                "total": 160,
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "dateTs": "2025-12-18T03:00:00.000Z",
+                "id": "eGVP5zrQdD5nYz1rt6QE",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 120,
+                    "method": "credito_1x",
+                    "name": "Manutenção"
+                  },
+                  {
+                    "type": "servico",
+                    "value": 40,
+                    "method": "pix",
+                    "name": "Decoração"
+                  }
+                ],
+                "date": "2025-12-18",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "professionalName": "Gabi",
+                "createdAt": "2025-12-18T14:42:05.255Z",
+                "obs": "Forma de pagamento: \n50,00 Pix \n110,00 crédito",
+                "clientName": "Manu Mattos"
+              },
+              {
+                "id": "sJ3qaKQKxslMEp0S49XQ",
+                "date": "2025-12-18",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "createdAt": "2025-12-18T14:36:51.896Z",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "total": 120,
+                "clientName": "Cris Mattos",
+                "dateTs": "2025-12-18T03:00:00.000Z",
+                "items": [
+                  {
+                    "name": "Manutenção",
+                    "type": "servico",
+                    "value": 120,
+                    "method": "credito_1x"
+                  }
+                ],
+                "obs": "",
+                "professionalName": "Gabi"
+              },
+              {
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "obs": "",
+                "createdAt": "2025-12-19T14:27:46.686Z",
+                "clientName": "Marina",
+                "id": "7LcTXk3uYtezN53T73t3",
+                "total": 90,
+                "date": "2025-12-19",
+                "items": [
+                  {
+                    "method": "pix",
+                    "value": 90,
+                    "name": "Esmaltação pé",
+                    "type": "servico"
+                  }
+                ],
+                "professionalName": "Gabi",
+                "creatorEmail": "gabrielastephane11@gmail.com"
+              },
+              {
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "createdAt": "2025-12-19T20:58:44.311Z",
+                "clientName": "Ellen",
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "id": "M1HM9oBwRJjgL96jvKj2",
+                "obs": "",
+                "professionalName": "Gabi",
+                "items": [
+                  {
+                    "method": "pix",
+                    "value": 90,
+                    "type": "servico",
+                    "name": "Esmaltação mão"
+                  },
+                  {
+                    "method": "pix",
+                    "name": "Decoração",
+                    "value": 10,
+                    "type": "servico"
+                  },
+                  {
+                    "value": 50,
+                    "type": "servico",
+                    "name": "Designer sobrancelha",
+                    "method": "pix"
+                  }
+                ],
+                "total": 150,
+                "date": "2025-12-19"
+              },
+              {
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "professionalName": "Gabi",
+                "clientName": "Camila",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "id": "efQS7rwRPgRYLcZOfDJg",
+                "date": "2025-12-19",
+                "obs": "",
+                "createdAt": "2025-12-19T20:57:42.924Z",
+                "items": [
+                  {
+                    "method": "pix",
+                    "name": "Manutenção",
+                    "type": "servico",
+                    "value": 120
+                  }
+                ],
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "total": 120
+              },
+              {
+                "createdAt": "2025-12-19T14:28:11.868Z",
+                "total": 120,
+                "professionalName": "Gabi",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "obs": "30 sinal",
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "clientName": "Pamela",
+                "id": "v4dCOGNw6DJvZuw7TP31",
+                "date": "2025-12-19",
+                "items": [
+                  {
+                    "method": "pix",
+                    "type": "servico",
+                    "value": 120,
+                    "name": "Manutenção"
+                  }
+                ]
+              },
+              {
+                "date": "2025-12-20",
+                "id": "ATXRXTUWjFViM77c8tM2",
+                "clientName": "Eloisa",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "obs": "",
+                "professionalName": "Gabi",
+                "total": 50,
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "createdAt": "2025-12-20T19:48:42.761Z",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 50,
+                    "name": "Designer sobrancelha",
+                    "method": "dinheiro"
+                  }
+                ]
+              },
+              {
+                "id": "E1IDWexyhqX5UKPYUapX",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "date": "2025-12-20",
+                "professionalName": "Gabi",
+                "total": 120,
+                "items": [
+                  {
+                    "type": "servico",
+                    "name": "Manutenção",
+                    "value": 120,
+                    "method": "pix"
+                  }
+                ],
+                "createdAt": "2025-12-20T19:49:05.381Z",
+                "obs": "",
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "clientName": "Juliana",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+              },
+              {
+                "obs": "",
+                "id": "LRYpl8MFVkl3mW7J2YEQ",
+                "createdAt": "2025-12-20T19:42:53.500Z",
+                "clientName": "Daiane",
+                "items": [
+                  {
+                    "type": "servico",
+                    "name": "Manutenção",
+                    "value": 120,
+                    "method": "pix"
+                  },
+                  {
+                    "method": "pix",
+                    "type": "servico",
+                    "value": 20,
+                    "name": "Decoração"
+                  }
+                ],
+                "date": "2025-12-20",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "professionalName": "Gabi",
+                "total": 140,
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3"
+              },
+              {
+                "items": [
+                  {
+                    "name": "Manutenção",
+                    "value": 120,
+                    "method": "pix",
+                    "type": "servico"
+                  }
+                ],
+                "clientName": "Carol",
+                "date": "2025-12-20",
+                "creatorEmail": "gabrielastephane11@gmail.com",
+                "time": "12:00",
+                "updatedAt": "2025-12-21T00:26:11.700Z",
+                "createdBy": "5fXzts78EkT6AO8gnRdWZjLLOKF3",
+                "obs": "Pagou antecipado para minha conta pessoal\n120 vale",
+                "createdAt": "2025-12-20T19:49:57.899Z",
+                "total": 120,
+                "professionalName": "Gabi",
+                "id": "w4ShLaihOgajhjp95tuc",
+                "dateTs": "2025-12-20T03:00:00.000Z"
+              }
+            ],
+            "advanceDetails": [
+              {
+                "value": 180,
+                "date": "2025-12-15",
+                "clientName": "Mari",
+                "obs": "180 Vale"
+              },
+              {
+                "obs": "100 vale",
+                "clientName": "Vale",
+                "date": "2025-12-16",
+                "value": 100
+              },
+              {
+                "clientName": "Dayene",
+                "value": 34,
+                "date": "2025-12-16",
+                "obs": "34 sinal"
+              },
+              {
+                "date": "2025-12-18",
+                "value": 50,
+                "obs": "50 sinal",
+                "clientName": "Ilana"
+              },
+              {
+                "clientName": "Elaine",
+                "obs": "50 sinal",
+                "date": "2025-12-18",
+                "value": 50
+              },
+              {
+                "value": 50,
+                "obs": "50 sinal",
+                "date": "2025-12-18",
+                "clientName": "Heloisa"
+              },
+              {
+                "value": 30,
+                "clientName": "Pamela",
+                "date": "2025-12-19",
+                "obs": "30 sinal"
+              },
+              {
+                "date": "2025-12-20",
+                "value": 120,
+                "obs": "Pagou antecipado para minha conta pessoal\n120 vale",
+                "clientName": "Carol"
+              }
+            ],
+            "advances": 614,
+            "total": 2110.01,
+            "items": [
+              {
+                "d": "2025-12-15",
+                "v": 90,
+                "m": "pix",
+                "c": "Mari",
+                "s": "Esmaltação mão"
+              },
+              {
+                "m": "pix",
+                "c": "Mari",
+                "d": "2025-12-15",
+                "v": 90,
+                "s": "Esmaltação pé"
+              },
+              {
+                "d": "2025-12-16",
+                "m": "pix",
+                "v": 0.01,
+                "c": "Vale",
+                "s": "Vale"
+              },
+              {
+                "m": "pix",
+                "d": "2025-12-16",
+                "c": "Dayene",
+                "v": 120,
+                "s": "Manutenção"
+              },
+              {
+                "s": "Designer sobrancelha",
+                "m": "pix",
+                "c": "Eliane",
+                "v": 50,
+                "d": "2025-12-16"
+              },
+              {
+                "s": "Esmaltação mão",
+                "c": "Sisi",
+                "d": "2025-12-16",
+                "v": 90,
+                "m": "pix"
+              },
+              {
+                "s": "Manutenção",
+                "m": "pix",
+                "v": 120,
+                "c": "Cibele",
+                "d": "2025-12-18"
+              },
+              {
+                "m": "pix",
+                "s": "Manutenção",
+                "c": "Ilana",
+                "d": "2025-12-18",
+                "v": 120
+              },
+              {
+                "m": "pix",
+                "c": "Elaine",
+                "d": "2025-12-18",
+                "v": 120,
+                "s": "Manutenção"
+              },
+              {
+                "v": 120,
+                "s": "Manutenção",
+                "m": "pix",
+                "c": "Heloisa",
+                "d": "2025-12-18"
+              },
+              {
+                "m": "credito_1x",
+                "d": "2025-12-18",
+                "v": 120,
+                "c": "Manu Mattos",
+                "s": "Manutenção"
+              },
+              {
+                "m": "pix",
+                "c": "Manu Mattos",
+                "v": 40,
+                "s": "Decoração",
+                "d": "2025-12-18"
+              },
+              {
+                "s": "Manutenção",
+                "v": 120,
+                "m": "credito_1x",
+                "c": "Cris Mattos",
+                "d": "2025-12-18"
+              },
+              {
+                "d": "2025-12-19",
+                "m": "pix",
+                "c": "Marina",
+                "v": 90,
+                "s": "Esmaltação pé"
+              },
+              {
+                "v": 90,
+                "d": "2025-12-19",
+                "s": "Esmaltação mão",
+                "m": "pix",
+                "c": "Ellen"
+              },
+              {
+                "v": 10,
+                "c": "Ellen",
+                "d": "2025-12-19",
+                "s": "Decoração",
+                "m": "pix"
+              },
+              {
+                "c": "Ellen",
+                "v": 50,
+                "m": "pix",
+                "d": "2025-12-19",
+                "s": "Designer sobrancelha"
+              },
+              {
+                "s": "Manutenção",
+                "m": "pix",
+                "v": 120,
+                "d": "2025-12-19",
+                "c": "Camila"
+              },
+              {
+                "v": 120,
+                "d": "2025-12-19",
+                "m": "pix",
+                "s": "Manutenção",
+                "c": "Pamela"
+              },
+              {
+                "d": "2025-12-20",
+                "s": "Designer sobrancelha",
+                "v": 50,
+                "m": "dinheiro",
+                "c": "Eloisa"
+              },
+              {
+                "v": 120,
+                "d": "2025-12-20",
+                "s": "Manutenção",
+                "c": "Juliana",
+                "m": "pix"
+              },
+              {
+                "v": 120,
+                "s": "Manutenção",
+                "c": "Daiane",
+                "d": "2025-12-20",
+                "m": "pix"
+              },
+              {
+                "m": "pix",
+                "c": "Daiane",
+                "v": 20,
+                "d": "2025-12-20",
+                "s": "Decoração"
+              },
+              {
+                "s": "Manutenção",
+                "m": "pix",
+                "v": 120,
+                "c": "Carol",
+                "d": "2025-12-20"
+              }
+            ],
+            "name": "Gabi",
+            "obsList": [
+              "15/12 (Mari): 180 Vale",
+              "16/12 (Vale): 100 vale",
+              "16/12 (Dayene): 34 sinal",
+              "18/12 (Ilana): 50 sinal",
+              "18/12 (Elaine): 50 sinal",
+              "18/12 (Heloisa): 50 sinal",
+              "18/12 (Manu Mattos): Forma de pagamento: \n50,00 Pix \n110,00 crédito",
+              "19/12 (Pamela): 30 sinal",
+              "20/12 (Carol): Pagou antecipado para minha conta pessoal\n120 vale"
+            ]
+          },
+          "Fran": {
+            "obsList": [],
+            "total": 2990,
+            "fichas": [
+              {
+                "professionalName": "Fran",
+                "creatorEmail": "frankokott@gmail.com",
+                "total": 290,
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "date": "2025-12-15",
+                "obs": "",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "id": "5gHovomNLbMbDx2v2hVA",
+                "createdAt": "2025-12-17T18:13:14.228Z",
+                "items": [
+                  {
+                    "name": "gloss express",
+                    "method": "credito_1x",
+                    "value": 120,
+                    "type": "servico"
+                  },
+                  {
+                    "method": "credito_1x",
+                    "value": 60,
+                    "type": "produto",
+                    "name": "produto gloss"
+                  },
+                  {
+                    "value": 110,
+                    "name": "corte",
+                    "method": "credito_1x",
+                    "type": "servico"
+                  }
+                ],
+                "clientName": "elisa yamaguch"
+              },
+              {
+                "clientName": "catia kokot",
+                "creatorEmail": "frankokott@gmail.com",
+                "createdAt": "2025-12-15T14:26:00.283Z",
+                "obs": "",
+                "total": 189,
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "professionalName": "Fran",
+                "id": "6R8M1fJ5tcHs2OeWkN8A",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "date": "2025-12-15",
+                "items": [
+                  {
+                    "method": "pix",
+                    "name": "afrodite",
+                    "value": 189,
+                    "type": "produto"
+                  }
+                ]
+              },
+              {
+                "id": "BV4LuZOydxs9DwPNbZhC",
+                "obs": "",
+                "creatorEmail": "frankokott@gmail.com",
+                "items": [
+                  {
+                    "method": "pix",
+                    "value": 300,
+                    "type": "servico",
+                    "name": "mechas"
+                  },
+                  {
+                    "name": "produto mechas",
+                    "value": 100,
+                    "type": "produto",
+                    "method": "pix"
+                  }
+                ],
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "professionalName": "Fran",
+                "total": 400,
+                "clientName": "Catia",
+                "date": "2025-12-15",
+                "createdAt": "2025-12-15T14:19:16.666Z",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2"
+              },
+              {
+                "createdAt": "2025-12-15T18:24:38.456Z",
+                "id": "CAj0mNBWx2riDdIJVfY3",
+                "items": [
+                  {
+                    "method": "debito",
+                    "name": "mechas",
+                    "value": 300,
+                    "type": "servico"
+                  },
+                  {
+                    "value": 100,
+                    "type": "produto",
+                    "method": "debito",
+                    "name": "produto mechas"
+                  }
+                ],
+                "creatorEmail": "frankokott@gmail.com",
+                "total": 400,
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "obs": "",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "professionalName": "Fran",
+                "clientName": "Andreia Kokott",
+                "date": "2025-12-15"
+              },
+              {
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "date": "2025-12-15",
+                "obs": "",
+                "professionalName": "Fran",
+                "items": [
+                  {
+                    "type": "servico",
+                    "method": "pix",
+                    "name": "coloração",
+                    "value": 200
+                  },
+                  {
+                    "method": "pix",
+                    "type": "produto",
+                    "value": 50,
+                    "name": "produto coloração"
+                  }
+                ],
+                "total": 250,
+                "creatorEmail": "frankokott@gmail.com",
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "clientName": "Eliane",
+                "createdAt": "2025-12-16T18:04:03.253Z",
+                "id": "CesIbZkaZA3XKnEC027H"
+              },
+              {
+                "items": [
+                  {
+                    "value": 130,
+                    "type": "servico",
+                    "name": "selagem",
+                    "method": "credito_1x"
+                  },
+                  {
+                    "name": "produto selagem",
+                    "method": "credito_1x",
+                    "value": 30,
+                    "type": "produto"
+                  }
+                ],
+                "createdAt": "2025-12-18T17:23:51.312Z",
+                "id": "M0TSYfyGyDkEc3gYfrvX",
+                "creatorEmail": "frankokott@gmail.com",
+                "total": 160,
+                "professionalName": "Fran",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "date": "2025-12-15",
+                "clientName": "the",
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "obs": ""
+              },
+              {
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "obs": "",
+                "id": "TWczpHresXlknExbuN2x",
+                "total": 260,
+                "items": [
+                  {
+                    "name": "selagem",
+                    "value": 130,
+                    "type": "servico",
+                    "method": "credito_1x"
+                  },
+                  {
+                    "method": "credito_1x",
+                    "name": "produto selagem",
+                    "type": "produto",
+                    "value": 30
+                  },
+                  {
+                    "method": "credito_1x",
+                    "name": "corte",
+                    "value": 100,
+                    "type": "servico"
+                  }
+                ],
+                "date": "2025-12-15",
+                "professionalName": "Fran",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "createdAt": "2025-12-16T23:14:05.258Z",
+                "creatorEmail": "frankokott@gmail.com",
+                "clientName": "Nivo"
+              },
+              {
+                "date": "2025-12-15",
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "obs": "",
+                "id": "VI5B2THjJeLmgcsyQjBz",
+                "clientName": "valquiria dos santos",
+                "creatorEmail": "frankokott@gmail.com",
+                "professionalName": "Fran",
+                "items": [
+                  {
+                    "name": "selagem",
+                    "type": "servico",
+                    "value": 130,
+                    "method": "credito_1x"
+                  },
+                  {
+                    "name": "produto selagem",
+                    "type": "produto",
+                    "value": 30,
+                    "method": "credito_1x"
+                  }
+                ],
+                "total": 160,
+                "createdAt": "2025-12-17T20:03:10.767Z",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2"
+              },
+              {
+                "createdAt": "2025-12-16T18:05:45.290Z",
+                "professionalName": "Fran",
+                "obs": "",
+                "id": "dcUqkNpgZ9cu9knsVfZa",
+                "creatorEmail": "frankokott@gmail.com",
+                "clientName": "gabriela misga",
+                "items": [
+                  {
+                    "type": "servico",
+                    "value": 200,
+                    "method": "pix",
+                    "name": "coloração"
+                  },
+                  {
+                    "type": "produto",
+                    "name": "produto coloração",
+                    "value": 50,
+                    "method": "pix"
+                  }
+                ],
+                "total": 250,
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "date": "2025-12-15",
+                "dateTs": "2025-12-15T03:00:00.000Z"
+              },
+              {
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "clientName": "julia misga",
+                "professionalName": "Fran",
+                "createdAt": "2025-12-16T18:04:46.052Z",
+                "items": [
+                  {
+                    "method": "pix",
+                    "type": "servico",
+                    "name": "coloração",
+                    "value": 200
+                  },
+                  {
+                    "name": "produto coloracaoo",
+                    "value": 50,
+                    "type": "produto",
+                    "method": "pix"
+                  }
+                ],
+                "creatorEmail": "frankokott@gmail.com",
+                "total": 250,
+                "date": "2025-12-15",
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "id": "e0ildjEtjrtu1XhGnQTe",
+                "obs": ""
+              },
+              {
+                "professionalName": "Fran",
+                "createdAt": "2025-12-17T21:30:42.492Z",
+                "date": "2025-12-15",
+                "creatorEmail": "frankokott@gmail.com",
+                "dateTs": "2025-12-15T03:00:00.000Z",
+                "total": 150,
+                "obs": "",
+                "id": "uK64r1iNyhQBjQRfERKp",
+                "clientName": "amanda dias",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "items": [
+                  {
+                    "method": "pix",
+                    "type": "servico",
+                    "name": "corte e tratamento",
+                    "value": 150
+                  }
+                ]
+              },
+              {
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "clientName": "carolaine souza",
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "date": "2025-12-19",
+                "creatorEmail": "frankokott@gmail.com",
+                "items": [
+                  {
+                    "value": 130,
+                    "type": "servico",
+                    "name": "selagem",
+                    "method": "pix"
+                  },
+                  {
+                    "type": "produto",
+                    "name": "produto selagem",
+                    "value": 30,
+                    "method": "pix"
+                  }
+                ],
+                "professionalName": "Fran",
+                "id": "QK1jKJTGoy2FDCl6w1on",
+                "total": 160,
+                "createdAt": "2025-12-19T15:35:40.651Z",
+                "obs": ""
+              },
+              {
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "obs": "",
+                "clientName": "tia su",
+                "id": "UvEWTJp9owyuTrsWaih2",
+                "items": [
+                  {
+                    "method": "debito",
+                    "value": 110,
+                    "type": "servico",
+                    "name": "corte"
+                  }
+                ],
+                "professionalName": "Fran",
+                "createdAt": "2025-12-18T18:21:28.809Z",
+                "creatorEmail": "frankokott@gmail.com",
+                "total": 110,
+                "date": "2025-12-19",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2"
+              },
+              {
+                "total": 150,
+                "professionalName": "Fran",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "obs": "",
+                "clientName": "malu ogg",
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "createdAt": "2025-12-19T18:50:33.800Z",
+                "id": "gsdEWGVQGJENiohCn5EQ",
+                "items": [
+                  {
+                    "name": "penteado",
+                    "method": "pix",
+                    "type": "servico",
+                    "value": 150
+                  }
+                ],
+                "creatorEmail": "frankokott@gmail.com",
+                "date": "2025-12-19"
+              },
+              {
+                "professionalName": "Fran",
+                "obs": "",
+                "creatorEmail": "frankokott@gmail.com",
+                "clientName": "ana carolina coradassi",
+                "createdAt": "2025-12-19T13:47:20.239Z",
+                "date": "2025-12-19",
+                "id": "iP4w1xfyVHXh0iFhIJP8",
+                "items": [
+                  {
+                    "value": 170,
+                    "type": "servico",
+                    "method": "pix",
+                    "name": "selagem termica"
+                  },
+                  {
+                    "value": 30,
+                    "type": "produto",
+                    "method": "pix",
+                    "name": "produto selagem"
+                  }
+                ],
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "total": 200
+              },
+              {
+                "total": 50,
+                "professionalName": "Fran",
+                "clientName": "luzia alves",
+                "id": "mj1tLNPklr6ScowvyQ61",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "obs": "",
+                "date": "2025-12-19",
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "createdAt": "2025-12-20T12:24:08.751Z",
+                "creatorEmail": "frankokott@gmail.com",
+                "items": [
+                  {
+                    "type": "servico",
+                    "name": "escova",
+                    "method": "debito",
+                    "value": 50
+                  }
+                ]
+              },
+              {
+                "creatorEmail": "frankokott@gmail.com",
+                "professionalName": "Fran",
+                "date": "2025-12-19",
+                "total": 200,
+                "id": "n7NjZpYgeW2f2dX8GWbU",
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "dateTs": "2025-12-19T03:00:00.000Z",
+                "createdAt": "2025-12-19T17:49:18.159Z",
+                "clientName": "ariele santos",
+                "obs": "",
+                "items": [
+                  {
+                    "method": "pix",
+                    "name": "tratamento e corte",
+                    "type": "servico",
+                    "value": 200
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "method": "credito_1x",
+                    "name": "corte",
+                    "value": 110,
+                    "type": "servico"
+                  }
+                ],
+                "createdBy": "ZzF1jHRD8uMA8TNJXVMBSQKnNUL2",
+                "createdAt": "2025-12-20T13:42:55.490Z",
+                "clientName": "elisa yamaguch",
+                "creatorEmail": "frankokott@gmail.com",
+                "total": 110,
+                "dateTs": "2025-12-20T03:00:00.000Z",
+                "id": "appAquZ6XiWnKaYnmAgI",
+                "obs": "",
+                "professionalName": "Fran",
+                "date": "2025-12-20"
+              }
+            ],
+            "name": "Fran",
+            "advanceDetails": [],
+            "advances": 0,
+            "items": [
+              {
+                "m": "credito_1x",
+                "d": "2025-12-15",
+                "s": "gloss express",
+                "v": 120,
+                "c": "elisa yamaguch"
+              },
+              {
+                "v": 110,
+                "m": "credito_1x",
+                "d": "2025-12-15",
+                "s": "corte",
+                "c": "elisa yamaguch"
+              },
+              {
+                "m": "pix",
+                "s": "mechas",
+                "v": 300,
+                "d": "2025-12-15",
+                "c": "Catia"
+              },
+              {
+                "s": "mechas",
+                "m": "debito",
+                "v": 300,
+                "c": "Andreia Kokott",
+                "d": "2025-12-15"
+              },
+              {
+                "v": 200,
+                "d": "2025-12-15",
+                "c": "Eliane",
+                "m": "pix",
+                "s": "coloração"
+              },
+              {
+                "c": "the",
+                "d": "2025-12-15",
+                "s": "selagem",
+                "v": 130,
+                "m": "credito_1x"
+              },
+              {
+                "c": "Nivo",
+                "v": 130,
+                "m": "credito_1x",
+                "s": "selagem",
+                "d": "2025-12-15"
+              },
+              {
+                "c": "Nivo",
+                "d": "2025-12-15",
+                "m": "credito_1x",
+                "s": "corte",
+                "v": 100
+              },
+              {
+                "m": "credito_1x",
+                "v": 130,
+                "c": "valquiria dos santos",
+                "s": "selagem",
+                "d": "2025-12-15"
+              },
+              {
+                "c": "gabriela misga",
+                "s": "coloração",
+                "d": "2025-12-15",
+                "m": "pix",
+                "v": 200
+              },
+              {
+                "s": "coloração",
+                "d": "2025-12-15",
+                "v": 200,
+                "m": "pix",
+                "c": "julia misga"
+              },
+              {
+                "c": "amanda dias",
+                "v": 150,
+                "s": "corte e tratamento",
+                "d": "2025-12-15",
+                "m": "pix"
+              },
+              {
+                "m": "pix",
+                "v": 130,
+                "s": "selagem",
+                "c": "carolaine souza",
+                "d": "2025-12-19"
+              },
+              {
+                "m": "debito",
+                "d": "2025-12-19",
+                "s": "corte",
+                "v": 110,
+                "c": "tia su"
+              },
+              {
+                "c": "malu ogg",
+                "v": 150,
+                "s": "penteado",
+                "m": "pix",
+                "d": "2025-12-19"
+              },
+              {
+                "s": "selagem termica",
+                "m": "pix",
+                "v": 170,
+                "c": "ana carolina coradassi",
+                "d": "2025-12-19"
+              },
+              {
+                "m": "debito",
+                "d": "2025-12-19",
+                "s": "escova",
+                "v": 50,
+                "c": "luzia alves"
+              },
+              {
+                "c": "ariele santos",
+                "s": "tratamento e corte",
+                "m": "pix",
+                "d": "2025-12-19",
+                "v": 200
+              },
+              {
+                "c": "elisa yamaguch",
+                "m": "credito_1x",
+                "s": "corte",
+                "d": "2025-12-20",
+                "v": 110
+              }
+            ]
+          }
+        },
+        "net": 3009.7345,
+        "gross": 6484.01,
+        "start": "2025-12-15",
+        "fees": 73.76850000000002,
+        "name": "Fechamento_2025-12-15_a_2025-12-20"
+      }
+    ],
+    "fechamentosMensais": []
+  }
+}

@@ -7,10 +7,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "electron:dev": "concurrently -k \"cross-env BROWSER=none npm run dev -- -p 3000\" \"wait-on http://localhost:3000 && electron .\"",
     "app:build": "npm run build && electron-builder",
-    "deploy": "vercel --prod"
+    "deploy": "vercel --prod -Q .vercel-cli"
   },
   "build": {
     "appId": "com.sistemadolsalao.app",
@@ -39,8 +39,8 @@
     "extends": null
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.89.0",
     "date-fns": "^4.1.0",
-    "firebase": "^12.6.0",
     "jspdf": "^3.0.4",
     "lucide-react": "^0.561.0",
     "next": "16.0.10",
@@ -58,7 +58,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.0.10",
     "tailwindcss": "^4",
-    "wait-on": "^9.0.3",
-    "vercel": "^39.0.0"
+    "vercel": "^50.4.5",
+    "wait-on": "^9.0.3"
   }
 }

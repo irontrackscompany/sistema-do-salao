@@ -1,7 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
-import { collection, query, where, onSnapshot, addDoc, updateDoc, deleteDoc, doc, Timestamp } from 'firebase/firestore';
-import { db, appId } from '@/lib/firebase';
+import { getSupabaseClient } from '@/lib/supabaseClient';
+import { formatDateBR, parseDateBRToISO } from '@/lib/date';
 import { Trash2, Edit } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
 import { toast } from 'sonner';
@@ -13,6 +13,17 @@ export default function FinanceTab() {
   const [loading, setLoading] = useState(false);
   const [summary, setSummary] = useState({ in: 0, out: 0, balance: 0 });
   const [editingId, setEditingId] = useState(null);
+
+  const [dateInput, setDateInput] = useState('');
+
+  const maskDateInput = (raw) => {
+    const s = String(raw ?? '').trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return formatDateBR(s, '');
+    const digits = s.replace(/\D/g, '').slice(0, 8);
+    if (digits.length <= 2) return digits;
+    if (digits.length <= 4) return `${digits.slice(0, 2)}-${digits.slice(2)}`;
+    return `${digits.slice(0, 2)}-${digits.slice(2, 4)}-${digits.slice(4)}`;
+  };
   
   const [formData, setFormData] = useState({
     date: new Date().toISOString().split('T')[0],
@@ -21,6 +32,11 @@ export default function FinanceTab() {
     type: 'out',
     value: ''
   });
+
+  useEffect(() => {
+    const next = formatDateBR(formData?.date, '');
+    setDateInput((prev) => (prev === next ? prev : next));
+  }, [formData?.date]);
 
   useEffect(() => {
     setCurrentMonth(new Date().toISOString().slice(0, 7));
@@ -40,130 +56,134 @@ export default function FinanceTab() {
     const startOfMonth = toStr(startDateObj);
     const endOfMonth = toStr(endDateObj);
 
-    // Fetch Fichas (Services & Products)
-    const fichasCol = collection(db, `artifacts/${appId}/public/data/fichas`);
-    const qFichasStr = query(
-        fichasCol,
-        where('date', '>=', startOfMonth),
-        where('date', '<=', endOfMonth)
-    );
-    const qFichasTs = query(
-        fichasCol,
-        where('dateTs', '>=', Timestamp.fromDate(startDateObj)),
-        where('dateTs', '<=', Timestamp.fromDate(new Date(endDateObj.getFullYear(), endDateObj.getMonth(), endDateObj.getDate(), 23, 59)))
-    );
+    const supabase = getSupabaseClient();
+    if (!supabase) {
+      setTransactions([]);
+      setSummary({ in: 0, out: 0, balance: 0 });
+      setLoading(false);
+      return;
+    }
 
-    // Fetch Expenses (Manual Entries)
-    const qExpenses = query(
-        collection(db, `artifacts/${appId}/public/data/expenses`),
-        where('date', '>=', startOfMonth),
-        where('date', '<=', endOfMonth)
-    );
+    let cancelled = false;
 
-    // Combine Streams (using getDocs for simplicity in React Effect, or parallel onSnapshot)
-    // For real-time updates on both, we need two listeners.
-    
-    let fichasData = [];
-    let expensesData = [];
+    const load = async () => {
+      try {
+        const [fichasRes, expensesRes] = await Promise.all([
+          supabase
+            .from('fichas')
+            .select('id,date,client_name,items,total')
+            .gte('date', startOfMonth)
+            .lte('date', endOfMonth),
+          supabase
+            .from('expenses')
+            .select('*')
+            .gte('date', startOfMonth)
+            .lte('date', endOfMonth),
+        ]);
 
-    const applyFichasSnap = (snap) => {
-        fichasData = [];
-        snap.forEach(doc => {
-            const d = doc.data();
-            // Process Items
-            let serviceTotal = 0;
-            if (d.items && Array.isArray(d.items)) {
-                d.items.forEach(item => {
-                    if (item.type === 'produto') {
-                        fichasData.push({ 
-                            id: doc.id + '_' + item.name, // Pseudo ID
-                            date: d.date || (d.dateTs?.toDate ? d.dateTs.toDate().toISOString().split('T')[0] : ''), 
-                            desc: `Venda: ${item.name} (${d.clientName})`, 
-                            category: 'venda_extra', 
-                            value: item.value, 
-                            type: 'in', 
-                            isSystem: true 
-                        });
-                    } else { 
-                        serviceTotal += item.value; 
-                    }
-                });
-            } else { 
-                serviceTotal = d.total; 
+        if (fichasRes.error) throw fichasRes.error;
+        if (expensesRes.error) throw expensesRes.error;
+
+        const fichasRows = Array.isArray(fichasRes.data) ? fichasRes.data : [];
+        const expensesRows = Array.isArray(expensesRes.data) ? expensesRes.data : [];
+
+        const fichasData = [];
+        fichasRows.forEach((row) => {
+          const items = Array.isArray(row?.items) ? row.items : [];
+          let serviceTotal = 0;
+          items.forEach((item) => {
+            if (item?.type === 'produto') {
+              fichasData.push({
+                id: `${row.id}_${item?.name || 'produto'}`,
+                date: row.date || '',
+                desc: `Venda: ${item?.name || 'Produto'} (${row?.client_name || ''})`,
+                category: 'venda_extra',
+                value: Number(item?.value) || 0,
+                type: 'in',
+                isSystem: true,
+              });
+            } else {
+              serviceTotal += Number(item?.value) || 0;
             }
+          });
 
-            if (serviceTotal > 0) {
-                fichasData.push({ 
-                    id: doc.id, 
-                    date: d.date || (d.dateTs?.toDate ? d.dateTs.toDate().toISOString().split('T')[0] : ''), 
-                    desc: `Atendimento: ${d.clientName}`, 
-                    category: 'Serviços', 
-                    value: serviceTotal, 
-                    type: 'in', 
-                    isSystem: true 
-                });
-            }
-        });
-        mergeAndSetData();
-    };
-    const unsubscribeFichasStr = onSnapshot(qFichasStr, applyFichasSnap);
-    const unsubscribeFichasTs = onSnapshot(qFichasTs, applyFichasSnap);
+          if (!items.length) serviceTotal = Number(row?.total) || 0;
 
-    const unsubscribeExpenses = onSnapshot(qExpenses, (snap) => {
-        expensesData = [];
-        snap.forEach(doc => {
-            const d = doc.data();
-            expensesData.push({ 
-                id: doc.id, 
-                ...d, 
-                type: d.type || 'out', 
-                isSystem: false 
+          if (serviceTotal > 0) {
+            fichasData.push({
+              id: row.id,
+              date: row.date || '',
+              desc: `Atendimento: ${row?.client_name || ''}`,
+              category: 'Serviços',
+              value: serviceTotal,
+              type: 'in',
+              isSystem: true,
             });
+          }
         });
-        mergeAndSetData();
-    });
 
-    const mergeAndSetData = () => {
+        const expensesData = expensesRows.map((d) => ({
+          id: d.id,
+          ...d,
+          type: d?.type || 'out',
+          isSystem: false,
+        }));
+
         const all = [...fichasData, ...expensesData];
         all.sort((a, b) => new Date(b.date) - new Date(a.date));
-        
+
         let totalIn = 0;
         let totalOut = 0;
-        all.forEach(t => {
-            if (t.type === 'in') totalIn += t.value;
-            else totalOut += t.value;
+        all.forEach((t) => {
+          const v = Number(t?.value) || 0;
+          if (t?.type === 'in') totalIn += v;
+          else totalOut += v;
         });
 
-        setTransactions(all);
-        setSummary({ in: totalIn, out: totalOut, balance: totalIn - totalOut });
-        setLoading(false);
+        if (!cancelled) {
+          setTransactions(all);
+          setSummary({ in: totalIn, out: totalOut, balance: totalIn - totalOut });
+        }
+      } catch (error) {
+        console.error('Error loading finance data:', error);
+        if (!cancelled) toast.error('Erro ao carregar fluxo de caixa.');
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
     };
 
+    load();
+
     return () => {
-        unsubscribeFichasStr();
-        unsubscribeFichasTs();
-        unsubscribeExpenses();
+      cancelled = true;
     };
-  }, [currentMonth]);
+  }, [currentMonth, user]);
 
   const handleSave = async () => {
     if (!user) return toast.error("Faça login.");
     if (!formData.desc || !formData.value) return toast.error("Preencha descrição e valor");
 
     try {
-      const collectionRef = collection(db, `artifacts/${appId}/public/data/expenses`);
+      const supabase = getSupabaseClient();
+      if (!supabase) return toast.error('Supabase não configurado.');
       const payload = {
         ...formData,
         value: parseFloat(formData.value) || 0,
-        createdAt: Timestamp.now()
+        created_at: new Date().toISOString(),
       };
 
       if (editingId) {
-        await updateDoc(doc(db, `artifacts/${appId}/public/data/expenses`, editingId), payload);
+        const { error } = await supabase.from('expenses').update(payload).eq('id', editingId);
+        if (error) throw error;
         toast.success("Lançamento atualizado!");
         setEditingId(null);
       } else {
-        await addDoc(collectionRef, payload);
+        const id =
+          typeof crypto !== 'undefined' && crypto.randomUUID
+            ? crypto.randomUUID()
+            : `${Date.now()}_${Math.random().toString(16).slice(2)}`;
+        const { error } = await supabase.from('expenses').insert({ id, ...payload });
+        if (error) throw error;
         toast.success("Lançamento salvo!");
       }
       
@@ -182,6 +202,7 @@ export default function FinanceTab() {
 
   const handleEdit = (t) => {
     if (t.isSystem) return alert("Este item é gerado automaticamente por uma Ficha.");
+    if (hasValeMarker(t?.desc)) return alert("Este lançamento é um Vale e não deve ser editado por aqui (usado no desconto do fechamento).");
     setEditingId(t.id);
     setFormData({
         date: t.date,
@@ -196,7 +217,10 @@ export default function FinanceTab() {
   const handleDelete = async (id) => {
     if (!confirm("Excluir lançamento?")) return;
     try {
-      await deleteDoc(doc(db, `artifacts/${appId}/public/data/expenses`, id));
+      const supabase = getSupabaseClient();
+      if (!supabase) return toast.error('Supabase não configurado.');
+      const { error } = await supabase.from('expenses').delete().eq('id', id);
+      if (error) throw error;
       toast.success("Lançamento excluído.");
     } catch (error) {
       console.error("Error deleting expense:", error);
@@ -216,64 +240,80 @@ export default function FinanceTab() {
   };
 
   const catMap = { 'insumos': 'Insumos', 'pessoal': 'Pessoal', 'fixas': 'Fixas', 'marketing': 'Mkt', 'venda_extra': 'Venda', 'outros': 'Outros' };
+  const cleanValeMarker = (desc) => {
+    const s = String(desc ?? '');
+    return s.replace(/\s*\[VALE(?:\|period=[^\]]+)?\]\s*$/i, '').trim();
+  };
+  const hasValeMarker = (desc) => /\[VALE(?:\|period=[^\]]+)?\]\s*$/i.test(String(desc ?? ''));
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
        <div className="lg:col-span-12">
-          <div className="card border-t-4 border-gray-800 p-6">
+          <div className="card border-t border-yellow-500/30 p-6 bg-[radial-gradient(900px_320px_at_0%_0%,var(--app-accent-glow),transparent_60%)]">
              <div className="flex justify-between items-center mb-6">
-                <h2 className="text-xl font-bold text-gray-800">Fluxo de Caixa</h2>
+                <h2 className="text-xl font-bold text-[var(--app-fg)] tracking-tight">Fluxo de Caixa</h2>
                 <input 
                   type="month" 
-                  className="input-field w-auto" 
+                  className="input-field w-auto focus:border-yellow-500 focus:ring-yellow-500/30" 
                   value={currentMonth}
                   onChange={(e) => setCurrentMonth(e.target.value)}
                 />
              </div>
              
              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                <div className="bg-green-50 p-4 rounded-xl border border-green-100">
-                   <span className="text-xs font-bold text-green-600 uppercase tracking-wider">Entradas</span>
-                   <div className="text-2xl font-bold text-green-700">R$ {summary.in.toFixed(2)}</div>
+                <div className="card p-4">
+                   <span className="text-xs font-bold text-[var(--app-text-muted)] uppercase tracking-wider">Entradas</span>
+                   <div className="text-2xl font-bold text-emerald-400">R$ {summary.in.toFixed(2)}</div>
                 </div>
-                <div className="bg-red-50 p-4 rounded-xl border border-red-100">
-                   <span className="text-xs font-bold text-red-600 uppercase tracking-wider">Saídas</span>
-                   <div className="text-2xl font-bold text-red-700">R$ {summary.out.toFixed(2)}</div>
+                <div className="card p-4">
+                   <span className="text-xs font-bold text-[var(--app-text-muted)] uppercase tracking-wider">Saídas</span>
+                   <div className="text-2xl font-bold text-rose-400">R$ {summary.out.toFixed(2)}</div>
                 </div>
-                <div className="bg-gray-50 p-4 rounded-xl border border-gray-200">
-                   <span className="text-xs font-bold text-gray-500 uppercase tracking-wider">Saldo</span>
-                   <div className={`text-2xl font-bold ${summary.balance >= 0 ? 'text-blue-600' : 'text-red-600'}`}>
+                <div className="card p-4">
+                   <span className="text-xs font-bold text-[var(--app-text-muted)] uppercase tracking-wider">Saldo</span>
+                   <div className={`text-2xl font-bold ${summary.balance >= 0 ? 'text-yellow-500' : 'text-rose-400'}`}>
                      R$ {summary.balance.toFixed(2)}
                    </div>
                 </div>
              </div>
 
-             <div className="bg-gray-50 p-4 rounded-xl border border-gray-200 mb-6">
-                <h3 className="text-sm font-bold text-gray-700 mb-3">{editingId ? 'Editar Lançamento' : 'Novo Lançamento Manual'}</h3>
+             <div className="card-muted p-4 mb-6">
+               <h3 className="text-sm font-bold text-[var(--app-fg)] mb-3">{editingId ? 'Editar Lançamento' : 'Novo Lançamento Manual'}</h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-3 items-end">
                     <div>
-                        <label className="text-xs text-gray-500 block mb-1">Data</label>
+                        <label className="text-xs text-[var(--app-text-muted)] block mb-1">Data</label>
                         <input 
-                          type="date" 
-                          className="input-field py-1.5 text-sm" 
-                          value={formData.date}
-                          onChange={e => setFormData({...formData, date: e.target.value})}
+                          type="text" 
+                          className="input-field py-1.5 text-sm focus:border-yellow-500 focus:ring-yellow-500/30" 
+                          placeholder="DD-MM-AAAA"
+                          inputMode="numeric"
+                          value={dateInput || ''}
+                          onChange={(e) => {
+                            const masked = maskDateInput(e.target.value);
+                            setDateInput(masked);
+                            if (!masked) {
+                              setFormData((prev) => ({ ...(prev || {}), date: '' }));
+                              return;
+                            }
+                            const iso = parseDateBRToISO(masked);
+                            if (iso) setFormData((prev) => ({ ...(prev || {}), date: iso }));
+                          }}
                         />
                     </div>
                     <div className="md:col-span-2">
-                        <label className="text-xs text-gray-500 block mb-1">Descrição</label>
+                        <label className="text-xs text-[var(--app-text-muted)] block mb-1">Descrição</label>
                         <input 
                           type="text" 
-                          className="input-field py-1.5 text-sm" 
+                          className="input-field py-1.5 text-sm focus:border-yellow-500 focus:ring-yellow-500/30" 
                           placeholder="Ex: Conta de Luz" 
                           value={formData.desc}
                           onChange={e => setFormData({...formData, desc: e.target.value})}
                         />
                     </div>
                     <div>
-                        <label className="text-xs text-gray-500 block mb-1">Categoria</label>
+                        <label className="text-xs text-[var(--app-text-muted)] block mb-1">Categoria</label>
                         <select 
-                          className="input-field py-1.5 text-sm"
+                          className="input-field py-1.5 text-sm focus:border-yellow-500 focus:ring-yellow-500/30"
                           value={formData.category}
                           onChange={e => setFormData({...formData, category: e.target.value})}
                         >
@@ -285,9 +325,9 @@ export default function FinanceTab() {
                         </select>
                     </div>
                     <div>
-                        <label className="text-xs text-gray-500 block mb-1">Tipo</label>
+                        <label className="text-xs text-[var(--app-text-muted)] block mb-1">Tipo</label>
                         <select 
-                          className="input-field py-1.5 text-sm"
+                          className="input-field py-1.5 text-sm focus:border-yellow-500 focus:ring-yellow-500/30"
                           value={formData.type}
                           onChange={e => setFormData({...formData, type: e.target.value})}
                         >
@@ -298,11 +338,11 @@ export default function FinanceTab() {
                 </div>
                 <div className="flex items-end gap-3 mt-3">
                     <div className="flex-grow">
-                        <label className="text-xs text-gray-500 block mb-1">Valor (R$)</label>
+                        <label className="text-xs text-[var(--app-text-muted)] block mb-1">Valor (R$)</label>
                         <input 
                           type="number" 
                           step="0.01" 
-                          className="input-field py-1.5 text-sm font-bold" 
+                          className="input-field py-1.5 text-sm font-bold focus:border-yellow-500 focus:ring-yellow-500/30" 
                           placeholder="0,00" 
                           value={formData.value}
                           onChange={e => setFormData({...formData, value: e.target.value})}
@@ -310,21 +350,21 @@ export default function FinanceTab() {
                     </div>
                     <button 
                       onClick={handleSave}
-                      className="btn btn-primary h-[38px] px-6 bg-gray-800 text-sm shadow-sm"
+                      className="btn h-[38px] px-6 bg-yellow-500 text-zinc-950 hover:bg-yellow-400 shadow-lg shadow-yellow-500/20"
                     >
                       {editingId ? 'Atualizar' : '➕ Lançar'}
                     </button>
                     {editingId && (
-                        <button onClick={handleCancel} className="btn bg-gray-200 text-gray-700 h-[38px] px-4">
+                        <button onClick={handleCancel} className="btn btn-secondary h-[38px] px-4">
                             Cancelar
                         </button>
                     )}
                 </div>
              </div>
 
-             <div className="overflow-x-auto rounded-lg border border-gray-200">
+             <div className="overflow-x-auto rounded-lg border border-[var(--app-border)] bg-[var(--app-surface)]">
                 <table className="w-full text-sm text-left">
-                   <thead className="bg-gray-100 text-gray-600 text-xs uppercase">
+                   <thead className="bg-[var(--app-surface-2)] text-[var(--app-text-muted)] text-xs uppercase">
                       <tr>
                          <th className="p-3">Data</th>
                          <th className="p-3">Descrição</th>
@@ -333,30 +373,35 @@ export default function FinanceTab() {
                          <th className="p-3 text-center">#</th>
                       </tr>
                    </thead>
-                   <tbody className="bg-white divide-y divide-gray-100">
+                   <tbody className="divide-y divide-[var(--app-border)]">
                       {loading ? (
-                         <tr><td colSpan="5" className="p-8 text-center"><div className="loading-spinner border-gray-400 mx-auto"></div></td></tr>
+                         <tr><td colSpan="5" className="p-8 text-center"><div className="loading-spinner border-yellow-500/40 mx-auto"></div></td></tr>
                       ) : transactions.length === 0 ? (
-                         <tr><td colSpan="5" className="p-4 text-center text-gray-400">Sem lançamentos.</td></tr>
+                         <tr><td colSpan="5" className="p-4 text-center text-[var(--app-text-subtle)]">Sem lançamentos.</td></tr>
                       ) : (
                         transactions.map(t => (
-                            <tr key={t.id} className="hover:bg-gray-50">
-                                <td className="p-3 font-mono text-gray-500">{t.date.split('-').reverse().slice(0, 2).join('/')}</td>
-                                <td className="p-3 font-medium text-gray-800">
-                                    {t.desc}
-                                    {t.isSystem && <span className="text-[10px] text-indigo-500 bg-indigo-50 px-1 ml-2 rounded">Auto</span>}
+                            <tr key={t.id} className="hover:bg-[var(--app-surface-2)] transition-colors">
+                                <td className="p-3 font-mono text-[var(--app-text-muted)]">{formatDateBR(t?.date, 'Data inválida')}</td>
+                                <td className="p-3 font-medium text-[var(--app-fg)]">
+                                    {cleanValeMarker(t.desc)}
+                                    {hasValeMarker(t.desc) && (
+                                      <span className="text-[10px] text-emerald-300 bg-emerald-500/10 border border-emerald-500/20 px-1.5 py-0.5 ml-2 rounded">
+                                        Vale
+                                      </span>
+                                    )}
+                                    {t.isSystem && <span className="text-[10px] text-yellow-500 bg-yellow-500/10 border border-yellow-500/20 px-1.5 py-0.5 ml-2 rounded">Auto</span>}
                                 </td>
-                                <td className="p-3 text-xs text-gray-500 uppercase">{catMap[t.category] || t.category}</td>
-                                <td className={`p-3 text-right font-bold ${t.type === 'in' ? 'text-green-600' : 'text-red-600'}`}>
+                                <td className="p-3 text-xs text-[var(--app-text-muted)] uppercase">{catMap[t.category] || t.category}</td>
+                                <td className={`p-3 text-right font-bold ${t.type === 'in' ? 'text-emerald-400' : 'text-rose-400'}`}>
                                     {t.type === 'in' ? '+' : '-'} R$ {t.value.toFixed(2)}
                                 </td>
                                 <td className="p-3 text-center flex justify-center items-center gap-1">
                                     {!t.isSystem && (
                                         <>
-                                            <button onClick={() => handleEdit(t)} className="text-gray-400 hover:text-blue-500 p-1" title="Editar">
+                                            <button onClick={() => handleEdit(t)} className="text-[var(--app-text-subtle)] hover:text-yellow-500 p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/30 rounded" title="Editar">
                                                 <Edit className="w-4 h-4" />
                                             </button>
-                                            <button onClick={() => handleDelete(t.id)} className="text-gray-400 hover:text-red-500 p-1" title="Excluir">
+                                            <button onClick={() => handleDelete(t.id)} className="text-[var(--app-text-subtle)] hover:text-rose-400 p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500/30 rounded" title="Excluir">
                                                 <Trash2 className="w-4 h-4" />
                                             </button>
                                         </>

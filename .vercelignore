@@ -1,8 +1,18 @@
 dist
+electron
+electron/**
 electron/*.dmg
 *.dmg
 *.blockmap
 builder-debug*.yml
 builder-effective-config*.yaml
 latest-mac*.yml
-
+backup_salao_*.json
+importBackup.js
+.trae
+.trae/**
+.vercel-cli
+.vercel-cli/**
+Sem Título 2.rtf
+index.html
+src/lib/supabaseClient 3.js

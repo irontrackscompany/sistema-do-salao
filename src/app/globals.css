@@ -5,33 +5,112 @@
 }
 
 :root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+  --app-bg: var(--color-zinc-950);
+  --app-fg: var(--color-zinc-100);
+  --app-accent: var(--color-yellow-500);
+  --app-accent-glow: color-mix(in srgb, var(--app-accent) 14%, transparent);
+  --app-accent-glow-2: color-mix(in srgb, var(--app-accent) 8%, transparent);
+  --app-text: var(--app-fg);
+  --app-text-muted: color-mix(in srgb, var(--color-zinc-100) 72%, transparent);
+  --app-text-subtle: color-mix(in srgb, var(--color-zinc-100) 58%, transparent);
+  --app-text-disabled: color-mix(in srgb, var(--color-zinc-100) 42%, transparent);
+  --app-muted: var(--app-text-muted);
+  --app-border: color-mix(in srgb, var(--color-zinc-100) 14%, transparent);
+  --app-surface: color-mix(in srgb, var(--color-zinc-900) 78%, transparent);
+  --app-surface-2: color-mix(in srgb, var(--color-zinc-900) 55%, transparent);
+  --app-card-bg: color-mix(in srgb, var(--color-zinc-800) 88%, transparent);
+  --app-card-muted-bg: color-mix(in srgb, var(--color-zinc-800) 68%, transparent);
+  --app-input-bg: color-mix(in srgb, var(--color-zinc-950) 40%, transparent);
+  --app-input-border: color-mix(in srgb, var(--color-zinc-100) 14%, transparent);
+  --app-placeholder: var(--app-text-subtle);
+}
+
+:root[data-theme='light'] {
+  --app-bg: var(--color-zinc-50);
+  --app-fg: var(--color-zinc-950);
+  --app-accent: var(--color-yellow-500);
+  --app-accent-glow: color-mix(in srgb, var(--app-accent) 6%, transparent);
+  --app-accent-glow-2: color-mix(in srgb, var(--app-accent) 4%, transparent);
+  --app-text: var(--app-fg);
+  --app-text-muted: color-mix(in srgb, var(--color-zinc-950) 80%, transparent);
+  --app-text-subtle: color-mix(in srgb, var(--color-zinc-950) 66%, transparent);
+  --app-text-disabled: color-mix(in srgb, var(--color-zinc-950) 48%, transparent);
+  --app-muted: var(--app-text-muted);
+  --app-border: color-mix(in srgb, var(--color-zinc-950) 14%, transparent);
+  --app-surface: color-mix(in srgb, var(--color-white) 92%, transparent);
+  --app-surface-2: color-mix(in srgb, var(--color-white) 72%, transparent);
+  --app-card-bg: color-mix(in srgb, var(--color-white) 92%, transparent);
+  --app-card-muted-bg: color-mix(in srgb, var(--color-white) 70%, transparent);
+  --app-input-bg: color-mix(in srgb, var(--color-white) 86%, transparent);
+  --app-input-border: color-mix(in srgb, var(--color-zinc-950) 14%, transparent);
+  --app-placeholder: var(--app-text-subtle);
 }
 
 body {
-  background-color: var(--color-slate-50);
-  color: var(--color-gray-900);
+  background-color: var(--app-bg);
+  background-image:
+    radial-gradient(1200px 600px at 20% -10%, var(--app-accent-glow), transparent 60%),
+    radial-gradient(900px 560px at 100% 0%, var(--app-accent-glow-2), transparent 55%);
+  background-attachment: fixed;
+  color: var(--app-text);
 }
 
 @layer components {
   .btn {
-    @apply px-4 py-2 rounded-lg font-medium transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg font-medium text-sm select-none transition-all duration-300 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/30 disabled:opacity-50 disabled:cursor-not-allowed;
   }
   .btn-primary {
-    @apply bg-indigo-600 text-white hover:bg-indigo-700 shadow-md hover:shadow-lg;
+    @apply bg-yellow-500 text-zinc-950 hover:bg-yellow-400 shadow-lg shadow-yellow-500/12 hover:shadow-yellow-500/18 focus-visible:ring-yellow-500/35;
+  }
+  .btn-secondary {
+    @apply border hover:bg-yellow-500/10 hover:border-yellow-500/20;
+    background-color: color-mix(in srgb, var(--app-surface) 65%, transparent);
+    border-color: var(--app-border);
+    color: var(--app-fg);
+  }
+  .btn-ghost {
+    @apply bg-transparent;
+    color: var(--app-text-muted);
+  }
+  .btn-ghost:hover {
+    background-color: color-mix(in srgb, var(--app-surface) 70%, transparent);
+  }
+  .btn-danger {
+    @apply bg-red-500 text-white hover:bg-red-400 shadow-lg shadow-red-500/10 focus-visible:ring-red-500/30;
   }
   .input-field {
-    @apply w-full rounded-lg border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 bg-white border p-2 text-sm;
+    @apply w-full rounded-lg border px-3 py-2 text-sm shadow-sm transition-colors duration-300 focus:outline-none focus:border-yellow-500 focus:ring-2 focus:ring-yellow-500/30;
+    background-color: var(--app-input-bg);
+    border-color: var(--app-input-border);
+    color: var(--app-fg);
+  }
+  .input-field::placeholder {
+    color: var(--app-placeholder);
   }
   .card {
-    @apply bg-white rounded-xl shadow-sm border border-gray-100;
+    @apply rounded-xl border shadow-lg transition-colors duration-300;
+    background-color: var(--app-card-bg);
+    border-color: var(--app-border);
+    box-shadow: 0 12px 24px color-mix(in srgb, var(--color-black) 28%, transparent);
+  }
+  .card-muted {
+    @apply rounded-xl border shadow-sm transition-colors duration-300;
+    background-color: var(--app-card-muted-bg);
+    border-color: var(--app-border);
+    box-shadow: 0 10px 18px color-mix(in srgb, var(--color-black) 18%, transparent);
   }
   .nav-pill {
-    @apply px-4 py-2 rounded-full text-sm font-medium transition-colors cursor-pointer text-gray-600 hover:bg-gray-100;
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-full border border-transparent text-xs md:text-sm font-medium cursor-pointer select-none transition-all duration-300 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-yellow-500/25;
+    color: var(--app-text-muted);
+  }
+  .nav-pill:hover {
+    background-color: var(--app-surface-2);
   }
   .nav-pill.active {
-    @apply bg-indigo-100 text-indigo-700 shadow-sm;
+    @apply bg-yellow-500/12 text-yellow-200 border border-yellow-500/22 shadow-sm shadow-yellow-500/8;
+  }
+
+  .loading-spinner {
+    @apply animate-spin rounded-full h-8 w-8 border-2 border-t-transparent;
   }
 }

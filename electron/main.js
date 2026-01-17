@@ -1,6 +1,9 @@
 const { app, BrowserWindow, Menu, ipcMain, shell } = require('electron');
 const path = require('path');
 
+app.commandLine.appendSwitch('no-sandbox');
+app.disableHardwareAcceleration();
+
 if (process.env.NODE_ENV !== 'production') console.log('Main process starting...');
 
 // ---------------------------------------------------------
@@ -103,8 +106,7 @@ function createMainWindow() {
 
     // Abre links externos no navegador padrão e não dentro do app
     mainWindow.webContents.setWindowOpenHandler(({ url }) => {
-      // Permitir popups de autenticação do Google/Firebase
-      if (url.includes('accounts.google.com') || url.includes('auth') || url.includes('firebase')) {
+      if (url.includes('accounts.google.com') || url.includes('/auth/v1') || url.includes('supabase')) {
         return { 
           action: 'allow',
           overrideBrowserWindowOptions: {
